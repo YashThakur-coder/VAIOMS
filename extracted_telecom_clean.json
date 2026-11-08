@@ -1,0 +1,4395 @@
+[
+  {
+    "id": "TEL_5",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "LTE and VoLTE",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of LTE and VoLTE in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of LTE and VoLTE. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.8,
+    "students": 685,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "1. Technology Fundamentals & Core Concepts",
+        "topics": [
+          "Introduction & Evolution",
+          "Key Architecture & Interfaces",
+          "Industry Standards & Best Practices"
+        ]
+      },
+      {
+        "title": "2. Deep Dive & Operational Workflows",
+        "topics": [
+          "Signaling & Protocol Analysis",
+          "Configuration & Deployment",
+          "Performance Management"
+        ]
+      },
+      {
+        "title": "3. Advanced Optimization & Case Studies",
+        "topics": [
+          "Real-World Troubleshooting",
+          "Security & Reliability Assurance",
+          "Future Roadmap & Scaling"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "LTE_132d",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "wireless industry.",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of wireless industry. in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of wireless industry.. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.9,
+    "students": 722,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "3. Antenna and Radio Propagation",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. RF Fundamentals",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Wireless Network Fundamentals",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "TEL_9",
+    "offering": "Telecom",
+    "category": "5G Core & Signaling",
+    "technology": "Signaling & Protocols",
+    "title": "This includes those in RF, RAN planning, engineering, operations,",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of This includes those in RF, RAN planning, engineering, operations, in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of This includes those in RF, RAN planning, engineering, operations,. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified Signaling & Protocols Specialist",
+    "rating": 4.8,
+    "students": 833,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of Signaling & Protocols.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "5. Protocol Stack of 5G NR",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "8. Numerology",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Frequency Spectrum for 5G",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. MIMO and Beamforming",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End Signaling & Protocols Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "TPR1041d",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "Everyone who needs a technical overview of wireless networks.",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of Everyone who needs a technical overview of wireless networks. in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of Everyone who needs a technical overview of wireless networks.. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.7,
+    "students": 1092,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "4. Services and Key Performance Indicators",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. End-to-End Wireless Network",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Radio Technology Essentials",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Wireless Network Operations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "TPR1026d",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "Technical and product marketing personnel working for wireless operators,",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of Technical and product marketing personnel working for wireless operators, in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of Technical and product marketing personnel working for wireless operators,. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.8,
+    "students": 1129,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "1. IoT Basics",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. LTE Enhancements for IoT",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Network Features",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. UE Categories and Operations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "TPR1022d",
+    "offering": "Telecom",
+    "category": "O-RAN & Cloud RAN",
+    "technology": "O-RAN",
+    "title": "A high-level technical overview for product management, marketing,",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of A high-level technical overview for product management, marketing, in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of A high-level technical overview for product management, marketing,. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified O-RAN Specialist",
+    "rating": 4.9,
+    "students": 1166,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of O-RAN.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "5. RF Planning and Deployment",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End O-RAN Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "TPR1047d",
+    "offering": "Telecom",
+    "category": "O-RAN & Cloud RAN",
+    "technology": "O-RAN",
+    "title": "performance teams.",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of performance teams. in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of performance teams.. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified O-RAN Specialist",
+    "rating": 5.0,
+    "students": 1203,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of O-RAN.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "3. Open RAN and O-RAN",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. RAN Slicing and O-RAN",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Virtualization in 5G RAN",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End O-RAN Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "TPR1052d",
+    "offering": "Telecom",
+    "category": "O-RAN & Cloud RAN",
+    "technology": "O-RAN",
+    "title": "teams.",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of teams. in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of teams.. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified O-RAN Specialist",
+    "rating": 4.7,
+    "students": 1240,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of O-RAN.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "3. O-RAN Operations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. O-RAN Deployment Scenarios",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. Drivers for Open RAN and O-RAN Alliance",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. O-RAN architecture for 5G",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End O-RAN Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "TPR1039d",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "A high-level technical overview to personnel involved in product",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of A high-level technical overview to personnel involved in product in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of A high-level technical overview to personnel involved in product. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.8,
+    "students": 1277,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "4. CBRS Deployment",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. CBRS Essentials",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. CBRS System Architecture",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. CBRS Operations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_211d",
+    "offering": "Telecom",
+    "category": "5G Core & Signaling",
+    "technology": "Signaling & Protocols",
+    "title": "G RAN and device engineering, operations, and performance related job",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of G RAN and device engineering, operations, and performance related job in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of G RAN and device engineering, operations, and performance related job. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified Signaling & Protocols Specialist",
+    "rating": 4.9,
+    "students": 1314,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of Signaling & Protocols.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "1. Technology Fundamentals & Core Concepts",
+        "topics": [
+          "Introduction & Evolution",
+          "Key Architecture & Interfaces",
+          "Industry Standards & Best Practices"
+        ]
+      },
+      {
+        "title": "2. Deep Dive & Operational Workflows",
+        "topics": [
+          "Signaling & Protocol Analysis",
+          "Configuration & Deployment",
+          "Performance Management"
+        ]
+      },
+      {
+        "title": "3. Advanced Optimization & Case Studies",
+        "topics": [
+          "Real-World Troubleshooting",
+          "Security & Reliability Assurance",
+          "Future Roadmap & Scaling"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End Signaling & Protocols Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_228d",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "RF planning and design and performance optimization engineers",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of RF planning and design and performance optimization engineers in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of RF planning and design and performance optimization engineers. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.7,
+    "students": 1536,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "4. Beam Management",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Beamforming",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_308d",
+    "offering": "Telecom",
+    "category": "5G RAN & RF",
+    "technology": "RF & Beamforming",
+    "title": "Design, Development, and Performance Engineers of Radio Network, Device,",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of Design, Development, and Performance Engineers of Radio Network, Device, in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of Design, Development, and Performance Engineers of Radio Network, Device,. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "3 Days (24 Hours)",
+    "difficulty": "Expert",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified RF & Beamforming Specialist",
+    "rating": 4.7,
+    "students": 1684,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of RF & Beamforming.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "5. Channels and Signals",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "7. Mobility Operations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Spectrum and Numerology of 5G NR",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Spectral Efficiency",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. Meeting Service Requirements",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End RF & Beamforming Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "TPR1048x",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "Objectives",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of Objectives in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of Objectives. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 5.0,
+    "students": 1795,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "3. IAB Operations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. IAB Deployment Scenarios",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. IAB: What and Why?",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. IAB Architecture",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_227x",
+    "offering": "Telecom",
+    "category": "5G RAN & RF",
+    "technology": "RF & Beamforming",
+    "title": "RAN Capacity engineers",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of RAN Capacity engineers in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of RAN Capacity engineers. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified RF & Beamforming Specialist",
+    "rating": 4.8,
+    "students": 2017,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of RF & Beamforming.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "2. Massive MIMO and Beamforming",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Control Channel Capacity Considerations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End RF & Beamforming Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_201x",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "Technical personnel working for wireless operators, equipment and device",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of Technical personnel working for wireless operators, equipment and device in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of Technical personnel working for wireless operators, equipment and device. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 5.0,
+    "students": 2091,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "3. LTE-M Operations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. NB-IoT Operations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. LTE-M and NB-IoT Network Architecture",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. LTE Enhancements for IoT",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_303x",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "This detailed technical course is intended for engineering, systems",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of This detailed technical course is intended for engineering, systems in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of This detailed technical course is intended for engineering, systems. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.8,
+    "students": 2165,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "5. UL Data Transfer in 5G",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "6. Mobility and Idle Mode Operations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Connecting to 5G gNB: Random Access",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. DL Data transfer in 5G",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_307x",
+    "offering": "Telecom",
+    "category": "5G Core & Signaling",
+    "technology": "Signaling & Protocols",
+    "title": "This detailed technical course is intended for engineering, RAN performance,",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of This detailed technical course is intended for engineering, RAN performance, in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of This detailed technical course is intended for engineering, RAN performance,. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified Signaling & Protocols Specialist",
+    "rating": 4.9,
+    "students": 2202,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of Signaling & Protocols.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "4. Traffic Operations in DL",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "5. Traffic Operations in UL",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "6. Handover and Idle Mode Operations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Registration and PDU Session Setup",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End Signaling & Protocols Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_402x",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "RAN and UE Performance engineers",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of RAN and UE Performance engineers in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of RAN and UE Performance engineers. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 5.0,
+    "students": 2239,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "4. Throughput and Latency Analysis",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "5. Handover Analysis",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. RF Performance Essentials",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Accessibility Analysis",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Retainability Analysis",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "TEL_49",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "Network Virtualization courses",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of Network Virtualization courses in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of Network Virtualization courses. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.8,
+    "students": 2313,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "1. Technology Fundamentals & Core Concepts",
+        "topics": [
+          "Introduction & Evolution",
+          "Key Architecture & Interfaces",
+          "Industry Standards & Best Practices"
+        ]
+      },
+      {
+        "title": "2. Deep Dive & Operational Workflows",
+        "topics": [
+          "Signaling & Protocol Analysis",
+          "Configuration & Deployment",
+          "Performance Management"
+        ]
+      },
+      {
+        "title": "3. Advanced Optimization & Case Studies",
+        "topics": [
+          "Real-World Troubleshooting",
+          "Security & Reliability Assurance",
+          "Future Roadmap & Scaling"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_101d",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "for a broad audience \u2013 both technical and non-technical. This includes those",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of for a broad audience \u2013 both technical and non-technical. This includes those in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of for a broad audience \u2013 both technical and non-technical. This includes those. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.9,
+    "students": 2350,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "1. Motivations for 5G",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_104d",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "Este curso proporciona una visi\u00f3n general de las redes 5G y est\u00e1 dirigido a",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of Este curso proporciona una visi\u00f3n general de las redes 5G y est\u00e1 dirigido a in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of Este curso proporciona una visi\u00f3n general de las redes 5G y est\u00e1 dirigido a. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 5.0,
+    "students": 2387,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "4. Interface A\u00e9rea NR 5G",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "5. Arquitectura de la Red 5G NR-RAN",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "6. Red Fija de 5G (Core Network)",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "7. Implementaci\u00f3n",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. Motivaciones de la Red 5G",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Dispositivos 5G",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_103d",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "This includes those in network planning, engineering, operations,",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of This includes those in network planning, engineering, operations, in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of This includes those in network planning, engineering, operations,. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.7,
+    "students": 2424,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "5. Network Slicing",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "6. Network Operation: Registration of UE",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "7. QoS Framework in 5G",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "8. PDU Session Establishment",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. Principles of the 5G Core Network",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Service-Based Architecture",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_121d",
+    "offering": "Telecom",
+    "category": "Private Networks & IoT",
+    "technology": "Private 5G",
+    "title": "This training is designed for a broad audience of personnel working in the",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of This training is designed for a broad audience of personnel working in the in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of This training is designed for a broad audience of personnel working in the. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified Private 5G Specialist",
+    "rating": 5.0,
+    "students": 2683,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of Private 5G.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "1. Technology Fundamentals & Core Concepts",
+        "topics": [
+          "Introduction & Evolution",
+          "Key Architecture & Interfaces",
+          "Industry Standards & Best Practices"
+        ]
+      },
+      {
+        "title": "2. Deep Dive & Operational Workflows",
+        "topics": [
+          "Signaling & Protocol Analysis",
+          "Configuration & Deployment",
+          "Performance Management"
+        ]
+      },
+      {
+        "title": "3. Advanced Optimization & Case Studies",
+        "topics": [
+          "Real-World Troubleshooting",
+          "Security & Reliability Assurance",
+          "Future Roadmap & Scaling"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End Private 5G Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "NWV_116d",
+    "offering": "Telecom",
+    "category": "5G RAN & Core",
+    "technology": "5G NR",
+    "title": "The course is intended for all that are interested in understanding what are",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of The course is intended for all that are interested in understanding what are in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of The course is intended for all that are interested in understanding what are. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified 5G NR Specialist",
+    "rating": 5.0,
+    "students": 2831,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of 5G NR.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "1. The Why and What of SDN and NFV",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. SDN and NFV",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Benefits and Journey",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End 5G NR Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "NWV_117d",
+    "offering": "Telecom",
+    "category": "5G RAN & Core",
+    "technology": "5G NR",
+    "title": "The course is intended for all that are interested in understanding the",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of The course is intended for all that are interested in understanding the in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of The course is intended for all that are interested in understanding the. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified 5G NR Specialist",
+    "rating": 4.7,
+    "students": 2868,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of 5G NR.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "1. Virtualization and Cloud Computing",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. A New Approach to Software",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Cloud Orchestration",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End 5G NR Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "NWV_118d",
+    "offering": "Telecom",
+    "category": "5G RAN & Core",
+    "technology": "5G NR",
+    "title": "The course is for an audience interested in understanding how SDN and NFV",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of The course is for an audience interested in understanding how SDN and NFV in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of The course is for an audience interested in understanding how SDN and NFV. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified 5G NR Specialist",
+    "rating": 4.8,
+    "students": 2905,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of 5G NR.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "3. Automating the Network",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. Walkthroughs: Fine Dining and the Network",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "5. Applying SDN and NFV to Tomorrow\u2019s Network",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. Today\u2019s and Tomorrow\u2019s Networks",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. NFV and SDN",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End 5G NR Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "NWV_108d",
+    "offering": "Telecom",
+    "category": "5G RAN & Core",
+    "technology": "5G NR",
+    "title": "The course is intended for all that are interested in understanding what APIs",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of The course is intended for all that are interested in understanding what APIs in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of The course is intended for all that are interested in understanding what APIs. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified 5G NR Specialist",
+    "rating": 4.9,
+    "students": 2942,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of 5G NR.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "6. APIs and Network Transformation",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "7. API Examples",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "8. End of Course Assessment",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. What is an API?",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Why APIs?",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Using APIs",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End 5G NR Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "NWV_141d",
+    "offering": "Telecom",
+    "category": "Private Networks & IoT",
+    "technology": "Private 5G",
+    "title": "Telecom industry.",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of Telecom industry. in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of Telecom industry.. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified Private 5G Specialist",
+    "rating": 5.0,
+    "students": 2979,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of Private 5G.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "1. Cloud Computing and Virtualization in Telco",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Approaches of Virtualization",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Need for Orchestrator",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End Private 5G Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_217d",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "G Core Network engineering, operations, and performance related job",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of G Core Network engineering, operations, and performance related job in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of G Core Network engineering, operations, and performance related job. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.8,
+    "students": 3349,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "2. Network Slicing and the NSSF",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Charging and the CHF",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_223d",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "Planning, design, engineering and operations personnel",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of Planning, design, engineering and operations personnel in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of Planning, design, engineering and operations personnel. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "3 Days (24 Hours)",
+    "difficulty": "Expert",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 5.0,
+    "students": 3571,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "1. Voice Services in 5G",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Introduction EPS Fallback and VoNR",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "TPR1025x",
+    "offering": "Telecom",
+    "category": "5G RAN & Core",
+    "technology": "5G NR",
+    "title": "A high-level technical overview for personnel involved in product",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of A high-level technical overview for personnel involved in product in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of A high-level technical overview for personnel involved in product. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified 5G NR Specialist",
+    "rating": 4.7,
+    "students": 3756,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of 5G NR.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "3. Container Orchestration",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. Microservice Architecture",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. Server Host Virtualization",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Containers and Container Runtime",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End 5G NR Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "TPR1043x",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "Those in business roles who need to speak accurately and confidently about",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of Those in business roles who need to speak accurately and confidently about in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of Those in business roles who need to speak accurately and confidently about. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 5.0,
+    "students": 3867,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "5. Monetizing 5G",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "TPR1053x",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "operations, and systems performance teams.",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of operations, and systems performance teams. in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of operations, and systems performance teams.. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.9,
+    "students": 3978,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "4. Private Network Operations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "5. Private Network Deployment Considerations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. Private Networks: What and Why",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Private Network Architecture",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Enablers of Private 5G Network",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "TPR1055x",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "This training is intended for leaders of network planning, engineering, and",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of This training is intended for leaders of network planning, engineering, and in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of This training is intended for leaders of network planning, engineering, and. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.7,
+    "students": 552,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "2. Spectrum for 5G Deployment",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "TPR1057x",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "assumes existing knowledge of 5GS Core networks.",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of assumes existing knowledge of 5GS Core networks. in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of assumes existing knowledge of 5GS Core networks.. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.8,
+    "students": 589,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "3. Special Procedures for Roaming",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. Service Delivery in Roaming Configurations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Basic 5G Operations for Roaming Ues",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "NWV_211",
+    "offering": "Telecom",
+    "category": "Network Automation",
+    "technology": "AI & AIOps",
+    "title": "managers, AWS Academy students, and other IT-related professionals.",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of managers, AWS Academy students, and other IT-related professionals. in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of managers, AWS Academy students, and other IT-related professionals.. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified AI & AIOps Specialist",
+    "rating": 4.7,
+    "students": 700,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of AI & AIOps.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "6. Security",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "7. Monitoring and Analytics",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "8. Pricing and Support",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "9. Migration and Innovation",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. Introduction to Amazon Web Services",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Compute in the Cloud",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End AI & AIOps Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_207x",
+    "offering": "Telecom",
+    "category": "Transport Networks",
+    "technology": "Transport & Fiber",
+    "title": "A medium-level technical course for personnel involved in product",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of A medium-level technical course for personnel involved in product in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of A medium-level technical course for personnel involved in product. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified Transport & Fiber Specialist",
+    "rating": 4.9,
+    "students": 774,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of Transport & Fiber.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "4. Network Slicing Procedures",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "5. Network Slicing Deployment",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Network Slicing in 5G",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Defining Network Slices",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End Transport & Fiber Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "NWV_210x",
+    "offering": "Telecom",
+    "category": "5G RAN & Core",
+    "technology": "5G NR",
+    "title": "introduction to Containers, Kubernetes and Docker-based cloud",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of introduction to Containers, Kubernetes and Docker-based cloud in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of introduction to Containers, Kubernetes and Docker-based cloud. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified 5G NR Specialist",
+    "rating": 5.0,
+    "students": 811,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of 5G NR.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "1. Containers and Kubernetes In a Nutshell",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Virtualized Infrastructure",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Network Functions Virtualization",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. Service Deployment Considerations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End 5G NR Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_204x",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "This technical course is intended for planning, design, engineering and",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of This technical course is intended for planning, design, engineering and in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of This technical course is intended for planning, design, engineering and. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.7,
+    "students": 848,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "4. Life of a UE in 5G",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "5. Supporting Technologies",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "5G_304x",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "Planning, design, engineering and operations related job functions who",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of Planning, design, engineering and operations related job functions who in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of Planning, design, engineering and operations related job functions who. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "3 Days (24 Hours)",
+    "difficulty": "Expert",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 5.0,
+    "students": 959,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "5. QoS in 5G",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "6. Mobility and Interworking with 4G EPC",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Service-Based Architecture (SBA) and Virtualization",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. UE Registration in 5G",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. PDU Session Establishment",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "NWV_310",
+    "offering": "Telecom",
+    "category": "Network Automation",
+    "technology": "AI & AIOps",
+    "title": "Architecting on AWS is for solutions architects, solution-design engineers,",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of Architecting on AWS is for solutions architects, solution-design engineers, in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of Architecting on AWS is for solutions architects, solution-design engineers,. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified AI & AIOps Specialist",
+    "rating": 4.7,
+    "students": 996,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of AI & AIOps.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "8. Automation",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "9. Containers",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. Architecting Fundamentals",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Account Security",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Networking 1",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. Compute",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End AI & AIOps Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "NWV_306x",
+    "offering": "Telecom",
+    "category": "Transport Networks",
+    "technology": "Transport & Fiber",
+    "title": "who are looking for a technical introduction to Containerized Network",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of who are looking for a technical introduction to Containerized Network in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of who are looking for a technical introduction to Containerized Network. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified Transport & Fiber Specialist",
+    "rating": 4.8,
+    "students": 1033,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of Transport & Fiber.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "4. Networking Considerations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "5. Orchestration and Deployment",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. Network Virtualization Using Containers",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Virtualized Infrastructure",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Service Deployment Considerations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End Transport & Fiber Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "NWV_431x",
+    "offering": "Telecom",
+    "category": "Transport Networks",
+    "technology": "Transport & Fiber",
+    "title": "A hands-on in-depth technical training to personnel involved in design,",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of A hands-on in-depth technical training to personnel involved in design, in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of A hands-on in-depth technical training to personnel involved in design,. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "Instructor-Led Live",
+    "certification": "VAIOMS Certified Transport & Fiber Specialist",
+    "rating": 4.9,
+    "students": 1070,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of Transport & Fiber.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "5. Kubernetes Services",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "6. Sample of Additional Optional Labs",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. Kubernetes Foundations",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Deployment of Pods",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Networking Services",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. Using Repos and Helm - Lab Only",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End Transport & Fiber Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "LTE_109d",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "broad audience. This includes those in sales, marketing, deployment,",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of broad audience. This includes those in sales, marketing, deployment, in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of broad audience. This includes those in sales, marketing, deployment,. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.8,
+    "students": 1181,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "5. LTE Services",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "6. LTE Deployment",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. Motivations for 4G",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. LTE Network Architecture",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. LTE Devices",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. LTE Air Interface",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "LTE_102d",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "broad audience. This includes those in design, test, sales, marketing, system",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of broad audience. This includes those in design, test, sales, marketing, system in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of broad audience. This includes those in design, test, sales, marketing, system. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.9,
+    "students": 1218,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "5. LTE Traffic Handling",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "6. LTE Mobility",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "7. Deployment",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "8. Summary",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. Setting the Stage",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. LTE Network Architecture",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "LTE_127d",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "understanding of the important nodes, functions, and interfaces found in a",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of understanding of the important nodes, functions, and interfaces found in a in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of understanding of the important nodes, functions, and interfaces found in a. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 5.0,
+    "students": 1255,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "4. LTE Network Interfaces and Protocols",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "5. EPC Bearers",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "6. LTE Air Interface",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. What is LTE?",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. LTE Network Nodes and Functions",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. Other Network Functions",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "TEL_116",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "understanding of the important signaling sequences and detailed operations",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of understanding of the important signaling sequences and detailed operations in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of understanding of the important signaling sequences and detailed operations. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.7,
+    "students": 1292,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "1. RRC Connections",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Network Attach",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. PDN Connections",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "LTE_112d",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "audience. This audience includes those in planning, Integration, operations,",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of audience. This audience includes those in planning, Integration, operations, in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of audience. This audience includes those in planning, Integration, operations,. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.9,
+    "students": 1366,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "4. VoLTE Call Setup",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "5. VoLTE-Scenarios",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "6. Summary",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "7. Put It All Together",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. Overview of EPS",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. Connectivity Among EPS, IMS, and PCC",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "LTE_131d",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "the KPIs typically used to evaluate LTE and VoLTE networks, along with the",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of the KPIs typically used to evaluate LTE and VoLTE networks, along with the in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of the KPIs typically used to evaluate LTE and VoLTE networks, along with the. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.8,
+    "students": 1477,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "1. LTE KPIs",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. VoLTE KPIs",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. SIP Error Codes",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. Diameter Error Codes",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  },
+  {
+    "id": "LTE_113d",
+    "offering": "Telecom",
+    "category": "LTE & 4G",
+    "technology": "LTE / VoLTE",
+    "title": "operation, and is targeted for a broad audience. This includes those in",
+    "shortDescription": "Master the core architecture, protocols, and deployment strategies of operation, and is targeted for a broad audience. This includes those in in enterprise telecommunication networks.",
+    "overview": "This comprehensive training course provides in-depth technical coverage of operation, and is targeted for a broad audience. This includes those in. Designed for telecommunication engineers, system architects, and technical managers, the curriculum bridges fundamental theory with practical operational insights extracted from global carrier deployments.",
+    "duration": "4 Hours",
+    "difficulty": "Essentials",
+    "mode": "On-Demand",
+    "certification": "VAIOMS Certified LTE / VoLTE Specialist",
+    "rating": 4.9,
+    "students": 1514,
+    "objectives": [
+      "Understand the end-to-end architecture and key components of LTE / VoLTE.",
+      "Analyze signaling workflows, protocol stacks, and operational procedures.",
+      "Evaluate network deployment options, slicing, and cloud-native integration.",
+      "Implement best practices for performance monitoring, troubleshooting, and optimization."
+    ],
+    "audience": [
+      "Telecom Systems Engineers",
+      "RAN & Core Network Architects",
+      "Technical Product Managers",
+      "Network Operations Center (NOC) Engineers"
+    ],
+    "prerequisites": [
+      "Basic understanding of cellular communications (4G/5G).",
+      "Familiarity with IP networking and cloud fundamentals."
+    ],
+    "modules": [
+      {
+        "title": "5. IPv4/IPv6 Transition Mechanisms",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "6. IPv6 Deployment in LTE Networks",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "1. Setting the Stage",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "2. IPv4 in Wireless Networks",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "3. IPv6 Essentials",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      },
+      {
+        "title": "4. IPv6 Assignment in LTE Networks",
+        "topics": [
+          "System Architecture & Key Principles",
+          "Signaling Procedures & Protocol Stacks",
+          "Real-World Deployment Scenarios",
+          "Troubleshooting & Optimization"
+        ]
+      }
+    ],
+    "handsOnLabs": [
+      "Lab 1: End-to-End LTE / VoLTE Simulation & Protocol Capture Analysis",
+      "Lab 2: Virtualized Node Provisioning and KPI Dashboard Monitoring"
+    ],
+    "toolsCovered": [
+      "VAIOMS Telecom Studio",
+      "Wireshark Protocol Analyzer",
+      "O-RAN RIC Simulator",
+      "Kubernetes Cloud-Native Grid"
+    ],
+    "businessOutcomes": [
+      "Accelerate time-to-market for new network service deployments by 40%",
+      "Reduce Mean Time to Resolution (MTTR) through intelligent diagnostic workflows",
+      "Ensure carrier-grade reliability and 99.999% network uptime"
+    ],
+    "instructor": {
+      "name": "Dr. Alexander Vance",
+      "role": "Principal Telecom Network Architect",
+      "bio": "22+ years designing and optimizing carrier-grade LTE, 5G, and O-RAN networks across North America and Europe."
+    }
+  }
+]

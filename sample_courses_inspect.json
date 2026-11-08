@@ -1,0 +1,314 @@
+[
+  {
+    "page": 2,
+    "first_line": "1",
+    "second_line": "The Trusted Training Partner",
+    "all_lines": [
+      "1",
+      "The Trusted Training Partner",
+      "to the World's Best Networks",
+      "ON-DEMAND",
+      "Courses that are entirely self-paced, so you can go at your own speed and on your own",
+      "schedule",
+      "EXPERT-LED LIVE",
+      "Courses led live by an Award expert to guide you through topics, exercises and",
+      "troubleshooting",
+      "WELCOME",
+      "Introductory",
+      "ESSENTIALS",
+      "Beginner",
+      "level",
+      "EXPLORING"
+    ]
+  },
+  {
+    "page": 3,
+    "first_line": "2",
+    "second_line": "CurriculumClick a Curriculum below to explore our courses:",
+    "all_lines": [
+      "2",
+      "CurriculumClick a Curriculum below to explore our courses:",
+      "5G AccessEnhance your skills with the most role-relevant 5G RAN courses in telecom",
+      "5G CoreBuild your skills with telecom\u2019s most relevant 5G Core and Network Virtualization courses",
+      "LTE and VoLTEEnhance your skills with the most role-relevant LTE courses in telecom",
+      "TransportLearn about the transport network and protocols that form the backbone of telecommunications",
+      "networks",
+      "Automation and InsightsRemove the daily grind from your workday by learning technologies behind intelligent business"
+    ]
+  },
+  {
+    "page": 4,
+    "first_line": "3",
+    "second_line": "5G",
+    "all_lines": [
+      "3",
+      "5G",
+      "Access",
+      "Curriculum"
+    ]
+  },
+  {
+    "page": 6,
+    "first_line": "LTE_132d",
+    "second_line": "ON-DEMAND",
+    "all_lines": [
+      "LTE_132d",
+      "ON-DEMAND",
+      "2.4  Cell site components",
+      "2.5  Radio Units and Baseband Units",
+      "2.6  C-RAN and V-RAN",
+      "3. Antenna and Radio Propagation",
+      "3.1  Cellular antenna evolution",
+      "3.2  Antenna parameters",
+      "3.3  Transmit and Receive chains",
+      "3.4  Advanced antenna techniques",
+      "3.5  MIMO techniques",
+      "3.6  Beamforming",
+      "Putting It All Together",
+      "Final Assessment",
+      "1. RF Fundamentals"
+    ]
+  },
+  {
+    "page": 7,
+    "first_line": "5G_105d",
+    "second_line": "ON-DEMAND",
+    "all_lines": [
+      "5G_105d",
+      "ON-DEMAND",
+      "1. MIMO Fundamentals",
+      "1.1  Transmit and Receive Diversity",
+      "1.2  MIMO: What and why?",
+      "1.3  Single-User MIMO (SU-MIMO)",
+      "1.4  Multi-User MIMO (MU-MIMO)",
+      "1.5  DL and UL MIMO in 5G",
+      "1.6  Massive MIMO",
+      "2. Beamforming",
+      "2.1  Beamforming: What and why?",
+      "2.2  Analog, digital and hybrid beamforming",
+      "2.3  Beamforming in 5G",
+      "3. Beamforming in 5G",
+      "3.1  Introduction to beam management"
+    ]
+  },
+  {
+    "page": 8,
+    "first_line": "5G_106dON-DEMAND",
+    "second_line": "1. Introduction to RAN",
+    "all_lines": [
+      "5G_106dON-DEMAND",
+      "1. Introduction to RAN",
+      "1.1  Wireless Networks Evolution",
+      "1.2  What is the RAN?",
+      "1.3  Centralized RAN and CPRI",
+      "1.4  Limitations of 4G RAN",
+      "1.5  5G RAN Deployments",
+      "1.6  RAN Deployment Infographic",
+      "2. 5G Split RAN and Fronthaul Upgrade",
+      "2.1  5G RAN Evolution",
+      "2.2  gNB Functions",
+      "2.3  Split Architecture of 5G RAN",
+      "2.4  Transport connectivity in the Split 5G RAN",
+      "3. Virtual and Open RAN",
+      "3.1  Virtualized and Open RAN"
+    ]
+  },
+  {
+    "page": 9,
+    "first_line": "5G_102Ad",
+    "second_line": "ON-DEMAND",
+    "all_lines": [
+      "5G_102Ad",
+      "ON-DEMAND",
+      "5. Protocol Stack of 5G NR",
+      "5.1  Protocol Stack Enhancements",
+      "Exercise: Protocol Stack",
+      "6. 5G Operating Bandwidth",
+      "6.1  Channel bandwidths",
+      "6.2  Use of OFDM",
+      "7. 5G NR Frame and Slot Structure",
+      "7.1  Flexible sub-carrier spacing",
+      "7.2  Flexible frame and slot structure",
+      "7.3  Carrier bandwidth part",
+      "8. Numerology",
+      "8.1  Importance of numerology in 5G NR",
+      "Putting It All Together"
+    ]
+  },
+  {
+    "page": 10,
+    "first_line": "5G_102Bd",
+    "second_line": "ON-DEMAND",
+    "all_lines": [
+      "5G_102Bd",
+      "ON-DEMAND",
+      "1. Key Signals and Channels of 5G NR",
+      "1.1  Downlink signals and channels",
+      "1.2  Uplink signals and channels",
+      "2. Life of a 5G UE",
+      "2.1  NSA vs. SA operations",
+      "2.2  Non-Standalone operations",
+      "2.3  Network acquisition",
+      "2.4  Attach",
+      "2.5  Data transfer",
+      "2.6  Standalone Operations",
+      "2.7  Network acquisition",
+      "2.8  Registration",
+      "2.9  PDU session setup"
+    ]
+  },
+  {
+    "page": 11,
+    "first_line": "5G_110d",
+    "second_line": "ON-DEMAND",
+    "all_lines": [
+      "5G_110d",
+      "ON-DEMAND",
+      "1. Why Open RAN in 5G?",
+      "1.1  Need for Open RAN",
+      "1.2  5G RAN Architecture",
+      "1.3  5G RAN components - gNB-CU, gNB-DU, RU",
+      "1.4  Role of O-RAN Alliance",
+      "2. O-RAN Architecture",
+      "2.1  Opening the Fronthaul",
+      "2.2  O-RAN open fronthaul split option 7-2x",
+      "2.3  O-RAN architecture overview",
+      "2.4  Role of SMO and RIC in O-RAN",
+      "2.5  Deploying the gNB in O-RAN",
+      "Putting It All Together",
+      "Final Assessment"
+    ]
+  },
+  {
+    "page": 12,
+    "first_line": "5G_111d",
+    "second_line": "ON-DEMAND",
+    "all_lines": [
+      "5G_111d",
+      "ON-DEMAND",
+      "1. Requirements for the 5G RAN",
+      "1.1  History of RAN Evolution",
+      "1.2  5G RAN Requirements",
+      "1.3  5G RAN Standards",
+      "2. Building Blocks of Open RAN",
+      "2.1  Disaggregating the Protocol Stack (Split RAN)",
+      "2.2  Split RAN and Location Flexibility",
+      "2.3  Disaggregating the Software Stack (Cloud RAN)",
+      "3. Migrating to Open RAN",
+      "3.1  Distributing RAN Intelligence",
+      "3.2  Multi-Vendor RAN Management",
+      "3.3  Extending the Vendor Ecosystem",
+      "4. Benefits and Challenges of Open RAN"
+    ]
+  },
+  {
+    "page": 13,
+    "first_line": "5G_112d",
+    "second_line": "ON-DEMAND",
+    "all_lines": [
+      "5G_112d",
+      "ON-DEMAND",
+      "1. Service Management and Orchestration (SMO)",
+      "1.1  SMO Business Benefits",
+      "1.2  SMO Architecture and Interfaces",
+      "1.3  SMO Key Functions",
+      "1.4  SMO Deployment Models",
+      "2. O-Cloud",
+      "2.1  O-Cloud Architecture",
+      "2.2  O-Cloud Interactions with the SMO",
+      "2.3  O-Cloud Service",
+      "2.4  O-Cloud Synchronization",
+      "2.5  O-Cloud Deployment Scenarios",
+      "Putting It All Together",
+      "Final Assessment"
+    ]
+  },
+  {
+    "page": 14,
+    "first_line": "5G_113d",
+    "second_line": "ON-DEMAND",
+    "all_lines": [
+      "5G_113d",
+      "ON-DEMAND",
+      "1. RIC and Apps in Open RAN",
+      "1.1  Distribution of Intelligence and Control in O-RAN",
+      "1.2  Benefits of Distributing Intelligence in the RAN",
+      "2. RIC Architecture and Interfaces",
+      "2.1  Functionality of RICs and Apps",
+      "2.2  Non-Real-Time RIC and the R1 Interface",
+      "2.3  Near-Real-Time RIC Architecture",
+      "2.4  The A1, E2, O1, and O2 Interfaces",
+      "3. Open RAN Control Loops",
+      "3.1  Open RAN Control Loops",
+      "3.2  Power Savings: Open Loop and Closed Loop Examples",
+      "3.3  DDoS Prevention using the E2 Interface",
+      "4. RIC and App Operations"
+    ]
+  },
+  {
+    "page": 15,
+    "first_line": "LTE_133d",
+    "second_line": "ON-DEMAND",
+    "all_lines": [
+      "LTE_133d",
+      "ON-DEMAND",
+      "1. Wireless Network Design Fundamentals",
+      "1.1  RF design fundamentals",
+      "2. Propagation Characterization",
+      "2.1  Propagation models and path loss",
+      "2.2  Multipath and fast fading",
+      "2.3  Shadowing and slow fading",
+      "3. Modeling Process",
+      "3.1  UE RF measurements",
+      "3.2  Coverage and capacity modeling",
+      "3.3  Link budget planning",
+      "4. Design Outputs",
+      "4.1  Cell size",
+      "4.2  Site selection"
+    ]
+  },
+  {
+    "page": 16,
+    "first_line": "TPR1041d",
+    "second_line": "ON-DEMAND",
+    "all_lines": [
+      "TPR1041d",
+      "ON-DEMAND",
+      "3.2  Idle mode and paging",
+      "3.3  Handover and roaming",
+      "Exercise: 4G UE Attach",
+      "Exercise: Knowledge check",
+      "4. Services and Key Performance Indicators",
+      "4.1  IMS network and VoLTE calls",
+      "4.2  Key Performance Indicators (KPIs)",
+      "Exercise: 4G VoLTE Call Flow",
+      "Exercise: Knowledge check",
+      "Putting it all together",
+      "Final assessment",
+      "1. End-to-End Wireless Network",
+      "1.1  Evolution of wireless networks"
+    ]
+  },
+  {
+    "page": 17,
+    "first_line": "TPR1026d",
+    "second_line": "ON-DEMAND",
+    "all_lines": [
+      "TPR1026d",
+      "ON-DEMAND",
+      "1. IoT Basics",
+      "1.1  IoT: What and Why?",
+      "1.2  Wireless Optimizations for IoT",
+      "Exercise: Knowledge Checks",
+      "2. LTE Enhancements for IoT",
+      "2.1  Capacity Management and Enhancements",
+      "2.2  Coverage Enhancements",
+      "2.3  Battery Life Enhancements",
+      "Exercise: Knowledge Checks",
+      "3. Network Features",
+      "3.1  Device Positioning",
+      "3.2  Network enhancements and Data delivery",
+      "Exercise: Knowledge Checks"
+    ]
+  }
+]
