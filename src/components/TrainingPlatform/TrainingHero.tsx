@@ -5,6 +5,7 @@ import {
   Sparkles, ArrowRight, Play, CheckCircle2, Shield, Zap, Cpu
 } from 'lucide-react';
 import HighlightText from '../HighlightText';
+import AmbientVideoHeroBackdrop from '../Media/AmbientVideoHeroBackdrop';
 
 const fadeUpVariant = {
   hidden: { opacity: 0, y: 30 },
@@ -75,25 +76,31 @@ const TrainingHero: React.FC<StatsProps> = ({ onBrowseClick, onExpertClick }) =>
   return (
     <div style={{ position: 'relative', overflow: 'hidden', paddingBottom: '4rem' }}>
       {/* SECTION 1: HERO */}
-      <section style={{ position: 'relative', paddingTop: '160px', paddingBottom: '80px', minHeight: '85vh', display: 'flex', alignItems: 'center' }}>
-        {/* Animated Cyber Background & Particle Effects */}
-        <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, zIndex: -2, background: 'radial-gradient(circle at 50% 20%, rgba(0, 212, 255, 0.15) 0%, rgba(5, 5, 5, 0.95) 70%, #050505 100%)' }} />
-        <div className="grid-bg" style={{ opacity: 0.3, position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, zIndex: -1 }} />
+      <section style={{ position: 'relative', paddingTop: '160px', paddingBottom: '80px', minHeight: '85vh', display: 'flex', alignItems: 'center', overflow: 'hidden' }}>
+        <AmbientVideoHeroBackdrop
+          mp4Src="/videos/domains/ai-ambient.mp4"
+          webmSrc="/videos/domains/ai-ambient.webm"
+          posterSrc="/images/domains/digital-infra.jpg"
+          alt="VAIOMS global learning academy environment"
+          accentColor="cyan"
+          opacity={0.34}
+        />
+        <div className="grid-bg" style={{ opacity: 0.25, position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, zIndex: 0, pointerEvents: 'none' }} />
         
         {/* Floating Neon Orbs */}
         <motion.div 
           variants={pulseVariant} 
           animate="animate"
-          style={{ position: 'absolute', top: '25%', left: '10%', width: '350px', height: '350px', borderRadius: '50%', background: 'radial-gradient(circle, rgba(0,212,255,0.2) 0%, transparent 70%)', filter: 'blur(50px)', zIndex: -1 }} 
+          style={{ position: 'absolute', top: '25%', left: '10%', width: '350px', height: '350px', borderRadius: '50%', background: 'radial-gradient(circle, rgba(0,212,255,0.2) 0%, transparent 70%)', filter: 'blur(50px)', zIndex: 0, pointerEvents: 'none' }} 
         />
         <motion.div 
           variants={pulseVariant} 
           animate="animate"
-          style={{ position: 'absolute', bottom: '15%', right: '10%', width: '400px', height: '400px', borderRadius: '50%', background: 'radial-gradient(circle, rgba(0,245,160,0.15) 0%, transparent 70%)', filter: 'blur(60px)', zIndex: -1 }} 
+          style={{ position: 'absolute', bottom: '15%', right: '10%', width: '400px', height: '400px', borderRadius: '50%', background: 'radial-gradient(circle, rgba(0,245,160,0.15) 0%, transparent 70%)', filter: 'blur(60px)', zIndex: 0, pointerEvents: 'none' }} 
         />
 
-        <div className="container" style={{ zIndex: 1 }}>
-          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(380px, 1fr))', gap: '4rem', alignItems: 'center' }}>
+        <div className="container" style={{ position: 'relative', zIndex: 1 }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(min(100%, 360px), 1fr))', gap: '4rem', alignItems: 'center' }}>
             
             {/* Left Content */}
             <motion.div variants={fadeUpVariant} initial="hidden" animate="show">
@@ -104,7 +111,7 @@ const TrainingHero: React.FC<StatsProps> = ({ onBrowseClick, onExpertClick }) =>
                 </span>
               </div>
 
-              <h1 className="heading-xl" style={{ fontSize: 'clamp(2.5rem, 5vw, 4.2rem)', lineHeight: 1.1, marginBottom: '1.5rem', fontWeight: 800 }}>
+              <h1 className="heading-xl" style={{ fontSize: 'clamp(2.1rem, 3.8vw, 3.6rem)', lineHeight: 1.1, marginBottom: '1.5rem', fontWeight: 800 }}>
                 Enterprise Training &amp; <br />
                 <span style={{ background: 'linear-gradient(90deg, #00D4FF 0%, #00F5A0 50%, #8A2BE2 100%)', WebkitBackgroundClip: 'text', WebkitTextFillColor: 'transparent', filter: 'drop-shadow(0 0 30px rgba(0,212,255,0.3))' }}>
                   Certification Platform
@@ -129,7 +136,7 @@ const TrainingHero: React.FC<StatsProps> = ({ onBrowseClick, onExpertClick }) =>
                 <button 
                   onClick={onExpertClick}
                   className="btn-outline-cyan" 
-                  style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', padding: '1rem 2.2rem', fontSize: '1rem', fontWeight: 600, borderRadius: '12px', background: 'rgba(255,255,255,0.03)', border: '1px solid rgba(255,255,255,0.15)', cursor: 'pointer' }}
+                  style={{ display: 'flex', alignItems: 'center', gap: '0.6rem', padding: '1rem 2.2rem', fontSize: '1rem', fontWeight: 600, borderRadius: '12px', color: '#FFFFFF', background: 'rgba(255,255,255,0.06)', border: '1px solid rgba(0, 212, 255, 0.35)', cursor: 'pointer' }}
                 >
                   <Users size={18} />
                   Talk to Expert

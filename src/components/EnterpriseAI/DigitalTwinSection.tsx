@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Factory, Building2, Zap, Home, Network, Cpu, Activity } from 'lucide-react';
 import HighlightText from '../HighlightText';
+import InteractiveVisualGallery from '../Media/InteractiveVisualGallery';
 
 const fadeUpVariant: any = {
   hidden: { opacity: 0, y: 30 },
@@ -151,6 +152,18 @@ const DigitalTwinSection: React.FC = () => {
             })}
           </div>
         </motion.div>
+
+        <div style={{ maxWidth: '960px', margin: '0 auto 4.5rem' }}>
+          <InteractiveVisualGallery
+            accentColor="#00FF9D"
+            height="340px"
+            items={[
+              { src: '/images/domains/smart-city-realestate.jpg', alt: 'Smart city digital twin infrastructure' },
+              { src: '/images/iot_smart_grid.jpg', alt: 'Connected IoT energy and transit twin' },
+              { src: '/images/domains/robotics-factory.jpg', alt: 'Industrial manufacturing digital twin' },
+            ]}
+          />
+        </div>
 
         {/* 6 Domains Grid */}
         <motion.div 

@@ -18,6 +18,7 @@ const AnimatedRoutes = () => {
         <Route path="/robotics" element={<Robotics />} />
         <Route path="/company" element={<Company />} />
         <Route path="/contact" element={<Contact />} />
+        <Route path="/support" element={<Contact />} />
         <Route path="/quantum" element={<Quantum />} />
         <Route path="/security" element={<Security />} />
         <Route path="/services" element={<Services />} />

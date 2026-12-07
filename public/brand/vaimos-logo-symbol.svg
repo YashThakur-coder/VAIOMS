@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 52 52" fill="none">
+  <defs>
+    <mask id="m-s" maskUnits="userSpaceOnUse" x="0" y="0" width="52" height="52">
+      <rect x="0" y="0" width="52" height="52" fill="#FFFFFF" />
+      <path d="M 4 28 C 15 32.5, 36.5 29, 48 16.5" stroke="#000000" stroke-width="6.4" stroke-linecap="round" fill="none" />
+    </mask>
+    <linearGradient id="s-s" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="100%" stop-color="#CBD5E1" />
+    </linearGradient>
+    <linearGradient id="c-s" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00D4FF" />
+      <stop offset="100%" stop-color="#00FF9D" />
+    </linearGradient>
+    <linearGradient id="a-s" x1="0" y1="0.7" x2="1" y2="0.2">
+      <stop offset="0%" stop-color="#00D4FF" stop-opacity="0.45" />
+      <stop offset="52%" stop-color="#00D4FF" />
+      <stop offset="100%" stop-color="#00FF9D" />
+    </linearGradient>
+  </defs>
+  <path d="M 42.5 14.5 C 33.5 9.5, 17 10.5, 8 18.5" stroke="#00D4FF" stroke-opacity="0.34" stroke-width="1.9" stroke-linecap="round" fill="none" />
+  <g mask="url(#m-s)">
+    <path d="M 6 9.5 L 15.5 9.5 L 23.4 25.4 L 16.8 27.6 Z" fill="url(#s-s)" />
+    <path d="M 46 9.5 L 36.5 9.5 L 28.6 25.4 L 35.2 23.8 Z" fill="url(#c-s)" />
+  </g>
+  <path d="M 4 28 C 15 32.5, 36.5 29, 48 16.5" stroke="url(#a-s)" stroke-width="2.5" stroke-linecap="round" fill="none" />
+  <path d="M 26 32.5 L 31.2 39 L 26 45.5 L 20.8 39 Z" fill="url(#c-s)" />
+</svg>

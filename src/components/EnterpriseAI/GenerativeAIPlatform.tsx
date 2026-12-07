@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Lock, Search, MessageSquare, Sliders, Cpu, ShieldCheck, GitMerge, Database, ArrowDown } from 'lucide-react';
 import HighlightText from '../HighlightText';
+import VisualFrame from '../Media/VisualFrame';
 
 const fadeUpVariant: any = {
   hidden: { opacity: 0, y: 30 },
@@ -50,6 +51,15 @@ const GenerativeAIPlatform: React.FC = () => {
             A secure, full-stack generative artificial intelligence architecture built for enterprise data sovereignty and deterministic business execution.
           </p>
         </motion.div>
+
+        <div style={{ maxWidth: '920px', margin: '0 auto 4rem' }}>
+          <VisualFrame
+            src="/images/domains/ai-neural.jpg"
+            alt="Generative AI neural inference architecture"
+            height="280px"
+            accentColor="#00D4FF"
+          />
+        </div>
 
         {/* Animated Architecture Visualization */}
         <motion.div 

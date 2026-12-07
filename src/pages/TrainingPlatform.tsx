@@ -1,5 +1,6 @@
 import React, { useState, useMemo } from 'react';
 import Navbar from '../components/Navbar';
+import TechNav from '../components/TechNav';
 import Footer from '../components/Footer';
 import TrainingHero from '../components/TrainingPlatform/TrainingHero';
 import TrainingSearchFilter from '../components/TrainingPlatform/TrainingSearchFilter';
@@ -95,8 +96,9 @@ const TrainingPlatform: React.FC = () => {
   return (
     <div style={{ background: '#050505', color: '#fff', minHeight: '100vh', position: 'relative' }}>
       
-      {/* Existing Navbar preserved */}
+      {/* Existing Navbar & TechNav preserved */}
       <Navbar />
+      <TechNav />
 
       {/* Main Content */}
       <main>

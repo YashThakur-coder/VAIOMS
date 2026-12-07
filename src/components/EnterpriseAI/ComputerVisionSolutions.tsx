@@ -2,6 +2,7 @@ import React from 'react';
 import { motion } from 'framer-motion';
 import { Eye, FileText, Scan, Video, CheckSquare, HeartPulse, Car, ShieldCheck } from 'lucide-react';
 import HighlightText from '../HighlightText';
+import VisualFrame from '../Media/VisualFrame';
 
 const fadeUpVariant: any = {
   hidden: { opacity: 0, y: 30 },
@@ -40,6 +41,15 @@ const ComputerVisionSolutions: React.FC = () => {
             Grant your enterprise software spatial awareness and sub-millisecond visual inspection capabilities using custom convolutional neural networks.
           </p>
         </motion.div>
+
+        <div style={{ maxWidth: '960px', margin: '0 auto 3.5rem' }}>
+          <VisualFrame
+            src="/images/vaioms_ai_visual.png"
+            alt="Computer vision neural perception network"
+            height="280px"
+            accentColor="#00FF9D"
+          />
+        </div>
 
         <motion.div 
           variants={staggerContainer}

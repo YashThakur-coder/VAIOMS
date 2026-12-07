@@ -1,234 +1,223 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { Menu, X, ChevronDown } from 'lucide-react';
+import { Menu, X, ChevronDown, ArrowRight } from 'lucide-react';
 import { motion, AnimatePresence } from 'framer-motion';
 import Logo from './Logo';
+import {
+  MAIN_NAV_LINKS,
+  TECH_CATEGORIES,
+  UNIFIED_CONTACT_LINK,
+} from '../data/navigation';
 
 const Navbar: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
-  const [moreOpen, setMoreOpen] = useState(false);
+  const [drawerPath, setDrawerPath] = useState<string | null>(null);
+  const [expandedState, setExpandedState] = useState<{ name: string; path: string } | null>(null);
   const location = useLocation();
+
+  const mobileMenuOpen = drawerPath === location.pathname;
+  const expandedCategory =
+    expandedState?.path === location.pathname ? expandedState.name : null;
+
+  const setMobileMenuOpen = (open: boolean) => {
+    setDrawerPath(open ? location.pathname : null);
+    if (!open) {
+      setExpandedState(null);
+    }
+  };
 
   useEffect(() => {
     const handleScroll = () => {
       setIsScrolled(window.scrollY > 10);
     };
-    window.addEventListener('scroll', handleScroll);
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  const primaryLinks = [
-    { name: 'Products', path: '/products' },
-    { name: 'Solutions', path: '/solutions' },
-    { name: 'Services', path: '/services' },
-    { name: 'Industries', path: '/' }, // linking home for now
-    { name: 'Partners', path: '/' },
-  ];
+  // Close mobile drawer on Escape
+  useEffect(() => {
+    if (!mobileMenuOpen) return;
+    const handleKeyDown = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        setDrawerPath(null);
+        setExpandedState(null);
+      }
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [mobileMenuOpen]);
 
-  const moreLinks = [
-    { name: 'Trainings', path: '/training' },
-    { name: 'Applications', path: '/' },
-    { name: 'Investments', path: '/' },
-    { name: 'Support', path: '/' },
-    { name: 'Resources', path: '/' },
-    { name: 'About Us', path: '/company' },
-    { name: 'Countries', path: '/' },
-  ];
+  const isNavLinkActive = (path: string, matchPaths?: string[]) => {
+    if (matchPaths && matchPaths.includes(location.pathname)) {
+      return true;
+    }
+    return path !== '/' && location.pathname === path;
+  };
+
+  const isContactActive = UNIFIED_CONTACT_LINK.matchPaths.includes(location.pathname);
+
+  const toggleMobileCategory = (name: string) => {
+    setExpandedState((prev) =>
+      prev?.path === location.pathname && prev.name === name
+        ? null
+        : { name, path: location.pathname }
+    );
+  };
 
   return (
-    <nav style={{
-      position: 'fixed',
-      top: 0,
-      left: 0,
-      right: 0,
-      zIndex: 100,
-      transition: 'all 0.3s ease',
-      backgroundColor: isScrolled ? 'rgba(10, 10, 10, 0.95)' : 'transparent',
-      backdropFilter: isScrolled ? 'blur(12px)' : 'none',
-      borderBottom: isScrolled ? '1px solid rgba(255,255,255,0.05)' : '1px solid transparent',
-      padding: '1.2rem 0',
-      height: '80px',
-      display: 'flex',
-      alignItems: 'center'
-    }}>
-      <div className="container" style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', width: '100%' }}>
-        
-        <Link to="/" className="nav-logo" style={{ display: 'flex', alignItems: 'center', textDecoration: 'none' }}>
-          <Logo style={{ height: '40px', width: 'auto' }} variant="default" />
+    <nav
+      aria-label="Primary Navigation"
+      className={`vaimos-navbar ${isScrolled || mobileMenuOpen ? 'is-scrolled' : ''}`}
+    >
+      <div className="vaimos-nav-inner">
+        <Link to="/" className="nav-logo" aria-label="VAIMOS Home">
+          <Logo className="vaimos-nav-logo-svg" variant="horizontal" />
         </Link>
 
-        {/* Desktop Nav */}
-        <div style={{ display: 'flex', gap: '2rem', alignItems: 'center' }} className="desktop-nav">
-          {primaryLinks.map((link) => {
-            const isActive = location.pathname === link.path;
-            return (
-              <Link 
-                key={link.name} 
-                to={link.path}
-                style={{
-                  fontFamily: 'Space Grotesk',
-                  fontSize: '0.8rem',
-                  fontWeight: 600,
-                  textTransform: 'uppercase',
-                  letterSpacing: '1px',
-                  color: isActive ? '#00D4FF' : 'var(--text-primary)',
-                  transition: 'color 0.3s ease',
-                }}
-                onMouseEnter={(e) => e.currentTarget.style.color = '#00D4FF'}
-                onMouseLeave={(e) => e.currentTarget.style.color = isActive ? '#00D4FF' : 'var(--text-primary)'}
-              >
-                {link.name}
-              </Link>
-            )
-          })}
-          
-          {/* More Dropdown */}
-          <div 
-            style={{ position: 'relative' }}
-            onMouseEnter={() => setMoreOpen(true)}
-            onMouseLeave={() => setMoreOpen(false)}
-          >
-            <div style={{
-              fontFamily: 'Space Grotesk',
-              fontSize: '0.8rem',
-              fontWeight: 600,
-              textTransform: 'uppercase',
-              letterSpacing: '1px',
-              color: moreOpen ? '#00D4FF' : 'var(--text-primary)',
-              cursor: 'pointer',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '4px'
-            }}>
-              More <ChevronDown size={14} />
-            </div>
-            
-            <AnimatePresence>
-              {moreOpen && (
-                <motion.div
-                  initial={{ opacity: 0, y: 10 }}
-                  animate={{ opacity: 1, y: 0 }}
-                  exit={{ opacity: 0, y: 10 }}
-                  transition={{ duration: 0.2 }}
-                  style={{
-                    position: 'absolute',
-                    top: '100%',
-                    right: 0,
-                    paddingTop: '1rem',
-                    width: '200px'
-                  }}
-                >
-                  <div style={{
-                    background: 'rgba(15, 15, 15, 0.95)',
-                    backdropFilter: 'blur(16px)',
-                    border: '1px solid rgba(255,255,255,0.08)',
-                    borderRadius: '8px',
-                    padding: '1rem 0',
-                    display: 'flex',
-                    flexDirection: 'column',
-                    boxShadow: '0 10px 30px rgba(0,0,0,0.5)'
-                  }}>
-                    {moreLinks.map(link => (
-                      <Link
-                        key={link.name}
-                        to={link.path}
-                        style={{
-                          padding: '0.7rem 1.5rem',
-                          fontFamily: 'Space Grotesk',
-                          fontSize: '0.8rem',
-                          fontWeight: 600,
-                          textTransform: 'uppercase',
-                          letterSpacing: '1px',
-                          color: 'var(--text-secondary)',
-                          transition: 'color 0.2s, background 0.2s'
-                        }}
-                        onMouseEnter={(e) => {
-                          e.currentTarget.style.color = '#00D4FF';
-                          e.currentTarget.style.backgroundColor = 'rgba(255,255,255,0.03)';
-                        }}
-                        onMouseLeave={(e) => {
-                          e.currentTarget.style.color = 'var(--text-secondary)';
-                          e.currentTarget.style.backgroundColor = 'transparent';
-                        }}
-                      >
-                        {link.name}
-                      </Link>
-                    ))}
-                  </div>
-                </motion.div>
-              )}
-            </AnimatePresence>
-          </div>
+        {/* Desktop & Laptop Single-Line Navigation */}
+        <div className="vaimos-desktop-nav">
+          <ul className="vaimos-nav-list">
+            {MAIN_NAV_LINKS.map((link) => {
+              const active = isNavLinkActive(link.path, link.matchPaths);
+              return (
+                <li key={link.name} className="vaimos-nav-item">
+                  <Link
+                    to={link.path}
+                    className={`vaimos-nav-link ${active ? 'is-active' : ''}`}
+                    aria-current={active ? 'page' : undefined}
+                  >
+                    {link.name}
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
 
-          <Link to="/contact" className="btn-cyan-solid" style={{ padding: '0.5rem 1.2rem', fontSize: '0.75rem' }}>
-            Contact Us
+          <Link
+            to={UNIFIED_CONTACT_LINK.path}
+            className={`btn-cyan-solid vaimos-nav-cta ${isContactActive ? 'is-active' : ''}`}
+            aria-current={isContactActive ? 'page' : undefined}
+          >
+            {UNIFIED_CONTACT_LINK.label}
           </Link>
         </div>
 
-        {/* Mobile Menu Toggle */}
-        <button 
-          className="mobile-nav-toggle"
-          style={{ display: 'none', color: 'var(--text-primary)' }}
+        {/* Tablet & Mobile Menu Toggle */}
+        <button
+          type="button"
+          className="vaimos-mobile-toggle"
+          aria-label={mobileMenuOpen ? 'Close navigation menu' : 'Open navigation menu'}
+          aria-expanded={mobileMenuOpen}
+          aria-controls="vaimos-mobile-drawer"
           onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
         >
           {mobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
         </button>
       </div>
 
-      {/* Mobile Nav Overlay */}
+      {/* Tablet & Mobile Click/Tap Expandable Navigation Drawer */}
       <AnimatePresence>
         {mobileMenuOpen && (
           <motion.div
-            initial={{ opacity: 0, y: -20 }}
+            id="vaimos-mobile-drawer"
+            initial={{ opacity: 0, y: -12 }}
             animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -20 }}
-            style={{
-              position: 'absolute',
-              top: '100%',
-              left: 0,
-              right: 0,
-              backgroundColor: 'rgba(10,10,10,0.98)',
-              backdropFilter: 'blur(20px)',
-              padding: '2rem',
-              display: 'flex',
-              flexDirection: 'column',
-              gap: '1rem',
-              borderBottom: '1px solid rgba(255,255,255,0.05)',
-              maxHeight: '80vh',
-              overflowY: 'auto'
-            }}
+            exit={{ opacity: 0, y: -12 }}
+            transition={{ duration: 0.22, ease: [0.22, 1, 0.36, 1] }}
+            className="vaimos-mobile-drawer"
           >
-            {[...primaryLinks, ...moreLinks, {name: 'Contact Us', path: '/contact'}].map((link) => (
-              <Link 
-                key={link.name} 
-                to={link.path}
+            <div className="vaimos-mobile-section-label">Navigation</div>
+            <div className="vaimos-mobile-links">
+              {MAIN_NAV_LINKS.map((link) => {
+                const active = isNavLinkActive(link.path, link.matchPaths);
+                return (
+                  <Link
+                    key={link.name}
+                    to={link.path}
+                    onClick={() => setMobileMenuOpen(false)}
+                    className={`vaimos-mobile-link ${active ? 'is-active' : ''}`}
+                  >
+                    <span>{link.name}</span>
+                    <ArrowRight size={14} className="vaimos-mobile-link-arrow" />
+                  </Link>
+                );
+              })}
+            </div>
+
+            <div className="vaimos-mobile-section-label" style={{ marginTop: '1.25rem' }}>
+              Platforms &amp; Domains
+            </div>
+            <div className="vaimos-mobile-accordions">
+              {TECH_CATEGORIES.map((category) => {
+                const isExpanded = expandedCategory === category.name;
+                const isCatActive = location.pathname === category.path;
+                return (
+                  <div key={category.name} className="vaimos-mobile-accordion">
+                    <button
+                      type="button"
+                      className={`vaimos-mobile-accordion-trigger ${isExpanded ? 'is-open' : ''} ${isCatActive ? 'is-active' : ''}`}
+                      aria-expanded={isExpanded}
+                      onClick={() => toggleMobileCategory(category.name)}
+                    >
+                      <span>{category.name}</span>
+                      <ChevronDown
+                        size={16}
+                        className={`vaimos-mobile-accordion-chevron ${isExpanded ? 'is-rotated' : ''}`}
+                      />
+                    </button>
+
+                    <AnimatePresence initial={false}>
+                      {isExpanded && (
+                        <motion.div
+                          initial={{ height: 0, opacity: 0 }}
+                          animate={{ height: 'auto', opacity: 1 }}
+                          exit={{ height: 0, opacity: 0 }}
+                          transition={{ duration: 0.2, ease: [0.22, 1, 0.36, 1] }}
+                          style={{ overflow: 'hidden' }}
+                        >
+                          <div className="vaimos-mobile-submenu">
+                            <Link
+                              to={category.path}
+                              onClick={() => setMobileMenuOpen(false)}
+                              className="vaimos-mobile-sublink is-overview"
+                            >
+                              Explore {category.name}
+                              <ArrowRight size={13} />
+                            </Link>
+                            {category.items.map((item) => (
+                              <Link
+                                key={item.label}
+                                to={item.path}
+                                onClick={() => setMobileMenuOpen(false)}
+                                className="vaimos-mobile-sublink"
+                              >
+                                {item.label}
+                              </Link>
+                            ))}
+                          </div>
+                        </motion.div>
+                      )}
+                    </AnimatePresence>
+                  </div>
+                );
+              })}
+            </div>
+
+            <div className="vaimos-mobile-cta-wrap">
+              <Link
+                to={UNIFIED_CONTACT_LINK.path}
                 onClick={() => setMobileMenuOpen(false)}
-                style={{
-                  fontFamily: 'Space Grotesk',
-                  fontSize: '0.9rem',
-                  fontWeight: 600,
-                  textTransform: 'uppercase',
-                  color: location.pathname === link.path ? '#00D4FF' : 'var(--text-primary)',
-                  padding: '0.5rem 0',
-                  borderBottom: '1px solid rgba(255,255,255,0.05)'
-                }}
+                className="btn-cyan-solid vaimos-mobile-cta"
               >
-                {link.name}
+                {UNIFIED_CONTACT_LINK.label}
               </Link>
-            ))}
+            </div>
           </motion.div>
         )}
       </AnimatePresence>
-      <style>{`
-        @media (max-width: 992px) {
-          .desktop-nav { display: none !important; }
-          .mobile-nav-toggle { display: block !important; }
-        }
-      `}</style>
     </nav>
   );
 };
 
 export default Navbar;
-

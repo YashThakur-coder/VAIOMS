@@ -10,6 +10,9 @@ import {
 import HighlightText from '../components/HighlightText';
 import TelecomIoT from '../components/TelecomIoT';
 import EnterpriseAI from './EnterpriseAI';
+import AmbientVideoHeroBackdrop from '../components/Media/AmbientVideoHeroBackdrop';
+import InteractiveVisualGallery from '../components/Media/InteractiveVisualGallery';
+import VisualFrame from '../components/Media/VisualFrame';
 
 // Animation Variants
 const staggerContainer = {
@@ -138,8 +141,16 @@ const Telecom = () => {
   return (
     <Layout>
       {/* 1. HERO SECTION */}
-      <section ref={heroRef} style={{ position: 'relative', minHeight: '90vh', display: 'flex', alignItems: 'center', paddingTop: '6rem', overflow: 'hidden' }}>
-        <div className="particles-bg" style={{ backgroundImage: 'radial-gradient(ellipse at 50% 50%, rgba(0, 255, 157, 0.1) 0%, transparent 60%)' }} />
+      <section ref={heroRef} style={{ position: 'relative', minHeight: '90vh', display: 'flex', alignItems: 'center', paddingTop: '9rem', overflow: 'hidden' }}>
+        <AmbientVideoHeroBackdrop
+          mp4Src="/videos/domains/telecom-ambient.mp4"
+          webmSrc="/videos/domains/telecom-ambient.webm"
+          posterSrc="/images/domains/global-telecom.jpg"
+          alt="Global 5G and 6G orbital telecommunications infrastructure"
+          accentColor="emerald"
+          opacity={0.44}
+        />
+        <div className="particles-bg" style={{ backgroundImage: 'radial-gradient(ellipse at 50% 50%, rgba(0, 255, 157, 0.1) 0%, transparent 60%)', zIndex: 1 }} />
         <div style={{ position: 'absolute', top: '20%', left: '10%', right: '10%', bottom: '20%', pointerEvents: 'none' }}>
           <div className="signal-ring" style={{ top: '50%', left: '50%', width: '300px', height: '300px', margin: '-150px 0 0 -150px', animationDelay: '0s' }} />
           <div className="signal-ring" style={{ top: '50%', left: '50%', width: '500px', height: '500px', margin: '-250px 0 0 -250px', animationDelay: '1s' }} />
@@ -490,7 +501,7 @@ const QuantumRoadmap = () => {
           variants={fadeUpVariant} initial="hidden" whileInView="show" viewport={{ once: true }}
           style={{ marginTop: '8rem', display: 'flex', flexWrap: 'wrap', background: 'rgba(10, 15, 25, 0.8)', border: '1px solid rgba(0, 102, 255, 0.2)', borderRadius: '16px', overflow: 'hidden', backdropFilter: 'blur(10px)' }}
         >
-          <div style={{ flex: '1 1 300px', backgroundImage: 'url(/images/vaioms_parallax_ai.png)', backgroundSize: 'cover', backgroundPosition: 'center', minHeight: '250px', position: 'relative' }}>
+          <div style={{ flex: '1 1 300px', backgroundImage: 'url(/images/domains/digital-infra.jpg)', backgroundSize: 'cover', backgroundPosition: 'center', minHeight: '250px', position: 'relative' }}>
             <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, background: 'linear-gradient(to right, rgba(10,15,25,0.1), rgba(10,15,25,1))' }} />
           </div>
           <div style={{ flex: '2 1 500px', padding: '3rem' }}>
@@ -514,15 +525,28 @@ const QuantumRoadmap = () => {
 const Quantum = () => {
   return (
     <Layout>
-      <div className="container" style={{ paddingTop: '8rem', paddingBottom: '6rem' }}>
-        <PageHeader 
-          pillText={<><Zap size={14} /> QUANTUM COMPUTING</>}
-          pillColor="#FF5E00"
-          titleLine1="BEYOND CLASSICAL"
-          titleLine2="LIMITATIONS"
-          titleColorClass="glow-text-orange"
-          subtext="Unlocking exponential computational power for cryptography, material science, and complex system simulation."
+      <section style={{ position: 'relative', overflow: 'hidden', paddingTop: '9.5rem', paddingBottom: '2rem' }}>
+        <AmbientVideoHeroBackdrop
+          mp4Src="/videos/domains/quantum-ambient.mp4"
+          webmSrc="/videos/domains/quantum-ambient.webm"
+          posterSrc="/images/domains/quantum-core.jpg"
+          alt="Quantum computing cryogenic processor core"
+          accentColor="orange"
+          opacity={0.42}
         />
+        <div className="container" style={{ position: 'relative', zIndex: 1 }}>
+          <PageHeader 
+            pillText={<><Zap size={14} /> QUANTUM COMPUTING</>}
+            pillColor="#FF5E00"
+            titleLine1="BEYOND CLASSICAL"
+            titleLine2="LIMITATIONS"
+            titleColorClass="glow-text-orange"
+            subtext="Unlocking exponential computational power for cryptography, material science, and complex system simulation."
+          />
+        </div>
+      </section>
+
+      <div className="container" style={{ paddingTop: '2rem', paddingBottom: '6rem' }}>
 
         {/* Horizontal Timeline Section */}
         <div style={{ margin: '6rem 0', position: 'relative', textAlign: 'center' }}>
@@ -575,7 +599,7 @@ const Quantum = () => {
           variants={fadeUpVariant} initial="hidden" whileInView="show" viewport={{ once: true }}
           style={{ marginBottom: '6rem', display: 'flex', flexWrap: 'wrap', background: 'rgba(15, 15, 20, 0.6)', border: '1px solid rgba(255, 255, 255, 0.05)', borderRadius: '16px', overflow: 'hidden', backdropFilter: 'blur(10px)' }}
         >
-          <div style={{ flex: '1 1 350px', backgroundImage: 'url(/images/vaioms_parallax_ai.png)', backgroundSize: 'cover', backgroundPosition: 'center', minHeight: '300px', position: 'relative' }}>
+          <div style={{ flex: '1 1 350px', backgroundImage: 'url(/images/domains/quantum-core.jpg)', backgroundSize: 'cover', backgroundPosition: 'center', minHeight: '300px', position: 'relative' }}>
             <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, background: 'linear-gradient(to right, rgba(15,15,20,0.1), rgba(15,15,20,1))' }} />
           </div>
           <div style={{ flex: '2 1 450px', padding: '3.5rem 3rem' }}>
@@ -604,26 +628,50 @@ const Quantum = () => {
 // ==========================================
 const Security = () => {
   const areas = [
-    { icon: <Shield size={32} color="#00D4FF" />, title: "CYBERSECURITY", desc: "Zero-trust architectures protecting endpoints, data centers, and perimeters against advanced persistent threats." },
-    { icon: <Radio size={32} color="#00FF9D" />, title: "TELECOM SECURITY", desc: "Securing 5G/6G core networks and edge infrastructure from intrusion and signaling attacks." },
-    { icon: <Brain size={32} color="#FF5E00" />, title: "AI SECURITY", desc: "Defending machine learning models against adversarial attacks, data poisoning, and model inversion." },
-    { icon: <Server size={32} color="#00D4FF" />, title: "CLOUD SECURITY", desc: "Continuous compliance and posture management for multi-cloud and hybrid environments." },
-    { icon: <Layers size={32} color="#00FF9D" />, title: "INFRASTRUCTURE PROTECTION", desc: "Physical and logical security convergence for critical infrastructure and smart city grids." }
+    { icon: <Shield size={32} color="#00D4FF" />, title: "CYBERSECURITY", desc: "Zero-trust architectures protecting endpoints, data centers, and perimeters against advanced persistent threats.", img: "/images/domains/cybersecurity-shield.jpg" },
+    { icon: <Radio size={32} color="#00FF9D" />, title: "TELECOM SECURITY", desc: "Securing 5G/6G core networks and edge infrastructure from intrusion and signaling attacks.", img: "/images/telecom_network_hub.jpg" },
+    { icon: <Brain size={32} color="#FF5E00" />, title: "AI SECURITY", desc: "Defending machine learning models against adversarial attacks, data poisoning, and model inversion.", img: "/images/domains/ai-neural.jpg" },
+    { icon: <Server size={32} color="#00D4FF" />, title: "CLOUD SECURITY", desc: "Continuous compliance and posture management for multi-cloud and hybrid environments.", img: "/images/domains/digital-infra.jpg" },
+    { icon: <Layers size={32} color="#00FF9D" />, title: "INFRASTRUCTURE PROTECTION", desc: "Physical and logical security convergence for critical infrastructure and smart city grids.", img: "/images/domains/smart-city-realestate.jpg" }
   ];
 
   return (
     <Layout>
-      <div className="container" style={{ paddingTop: '8rem', paddingBottom: '6rem' }}>
-        <PageHeader 
-          pillText={<><Shield size={14} /> ENTERPRISE SECURITY</>}
-          pillColor="#00D4FF"
-          titleLine1="UNCOMPROMISING"
-          titleLine2="PROTECTION"
-          titleColorClass="glow-text-cyan"
-          subtext="Military-grade security protocols engineered for modern AI, Telecom, and Quantum infrastructure."
+      <section style={{ position: 'relative', overflow: 'hidden', paddingTop: '9.5rem', paddingBottom: '2rem' }}>
+        <AmbientVideoHeroBackdrop
+          mp4Src="/videos/domains/security-ambient.mp4"
+          webmSrc="/videos/domains/security-ambient.webm"
+          posterSrc="/images/domains/cybersecurity-shield.jpg"
+          alt="Zero-trust cryptographic defense perimeter"
+          accentColor="cyan"
+          opacity={0.44}
         />
+        <div className="container" style={{ position: 'relative', zIndex: 1 }}>
+          <PageHeader 
+            pillText={<><Shield size={14} /> ENTERPRISE SECURITY</>}
+            pillColor="#00D4FF"
+            titleLine1="UNCOMPROMISING"
+            titleLine2="PROTECTION"
+            titleColorClass="glow-text-cyan"
+            subtext="Military-grade security protocols engineered for modern AI, Telecom, and Quantum infrastructure."
+          />
+        </div>
+      </section>
 
-        <div style={{ position: 'relative', padding: '4rem 0' }}>
+      <div className="container" style={{ paddingTop: '2rem', paddingBottom: '6rem' }}>
+        <div style={{ maxWidth: '960px', margin: '0 auto 4rem' }}>
+          <InteractiveVisualGallery
+            accentColor="#00D4FF"
+            height="340px"
+            items={[
+              { src: '/images/domains/cybersecurity-shield.jpg', alt: 'Zero-trust hexagonal cryptographic shield' },
+              { src: '/images/domains/digital-infra.jpg', alt: 'Secured hyperscale cloud corridor' },
+              { src: '/images/domains/global-telecom.jpg', alt: 'Protected global telecommunications mesh' },
+            ]}
+          />
+        </div>
+
+        <div style={{ position: 'relative', padding: '2rem 0 4rem' }}>
           {/* Cyber Grid Background */}
           <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, backgroundImage: 'linear-gradient(rgba(0, 212, 255, 0.05) 1px, transparent 1px), linear-gradient(90deg, rgba(0, 212, 255, 0.05) 1px, transparent 1px)', backgroundSize: '40px 40px', zIndex: -1, maskImage: 'radial-gradient(ellipse at center, black 40%, transparent 80%)', WebkitMaskImage: 'radial-gradient(ellipse at center, black 40%, transparent 80%)' }} />
 
@@ -635,11 +683,12 @@ const Security = () => {
             style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(300px, 1fr))', gap: '2rem' }}
           >
             {areas.map((area, i) => (
-              <motion.div key={i} variants={fadeUpVariant} className="dark-card" style={{ background: 'rgba(10,10,10,0.8)', backdropFilter: 'blur(10px)' }}>
-                <div style={{ marginBottom: '1.5rem', background: 'rgba(255,255,255,0.03)', width: '60px', height: '60px', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '12px' }}>
+              <motion.div key={i} variants={fadeUpVariant} className="dark-card" style={{ background: 'rgba(10,10,10,0.8)', backdropFilter: 'blur(10px)', display: 'flex', flexDirection: 'column', gap: '1.25rem' }}>
+                <VisualFrame src={area.img} alt={area.title} height="150px" borderRadius="10px" overlayOpacity={0.35} />
+                <div style={{ background: 'rgba(255,255,255,0.03)', width: '56px', height: '56px', display: 'flex', alignItems: 'center', justifyContent: 'center', borderRadius: '12px' }}>
                   {area.icon}
                 </div>
-                <h3 style={{ fontSize: '1.2rem', marginBottom: '1rem', fontWeight: 700, letterSpacing: '1px' }}><HighlightText text={area.title} /></h3>
+                <h3 style={{ fontSize: '1.2rem', marginBottom: '0.25rem', fontWeight: 700, letterSpacing: '1px' }}><HighlightText text={area.title} /></h3>
                 <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem', lineHeight: 1.6 }}><HighlightText text={area.desc} /></p>
               </motion.div>
             ))}
@@ -665,22 +714,35 @@ const Robotics = () => {
   ];
 
   const cards = [
-    { icon: <Bot size={28} color="#FF5E00" />, title: "AI-POWERED ROBOTICS", desc: "Intelligent robotic systems that learn from their environment, adapt to new tasks, and operate with unprecedented precision and autonomy.", tags: ["COMPUTER VISION", "REINFORCEMENT LEARNING", "NATURAL LANGUAGE COMMANDS", "SELF-OPTIMIZATION"] },
-    { icon: <Factory size={28} color="#00D4FF" />, title: "SMART FACTORIES", desc: "Complete Industry 4.0 solutions combining IoT sensors, AI analytics, and robotic automation for fully autonomous manufacturing.", tags: ["DIGITAL TWINS", "PREDICTIVE MAINTENANCE", "QUALITY CONTROL AI", "SUPPLY CHAIN OPTIMIZATION"] },
-    { icon: <Eye size={28} color="#00FF9D" />, title: "AUTONOMOUS SYSTEMS", desc: "Self-driving machines, drones, and robotic platforms engineered for logistics, surveillance, agriculture, and exploration.", tags: ["SLAM NAVIGATION", "MULTI-AGENT COORDINATION", "EDGE AI PROCESSING", "FAILSAFE PROTOCOLS"] }
+    { icon: <Bot size={28} color="#FF5E00" />, title: "AI-POWERED ROBOTICS", desc: "Intelligent robotic systems that learn from their environment, adapt to new tasks, and operate with unprecedented precision and autonomy.", tags: ["COMPUTER VISION", "REINFORCEMENT LEARNING", "NATURAL LANGUAGE COMMANDS", "SELF-OPTIMIZATION"], img: "/images/domains/robotics-factory.jpg" },
+    { icon: <Factory size={28} color="#00D4FF" />, title: "SMART FACTORIES", desc: "Complete Industry 4.0 solutions combining IoT sensors, AI analytics, and robotic automation for fully autonomous manufacturing.", tags: ["DIGITAL TWINS", "PREDICTIVE MAINTENANCE", "QUALITY CONTROL AI", "SUPPLY CHAIN OPTIMIZATION"], img: "/images/vaioms_parallax_robotics.png" },
+    { icon: <Eye size={28} color="#00FF9D" />, title: "AUTONOMOUS SYSTEMS", desc: "Self-driving machines, drones, and robotic platforms engineered for logistics, surveillance, agriculture, and exploration.", tags: ["SLAM NAVIGATION", "MULTI-AGENT COORDINATION", "EDGE AI PROCESSING", "FAILSAFE PROTOCOLS"], img: "/images/iot_smart_grid.jpg" }
   ];
 
   return (
     <Layout>
-      <div className="container" style={{ paddingTop: '8rem', paddingBottom: '6rem' }}>
-        <PageHeader 
-          pillText={<><Settings size={14} /> ROBOTICS & AUTOMATION</>}
-          pillColor="#FF5E00"
-          titleLine1="INTELLIGENT"
-          titleLine2="AUTOMATION"
-          titleColorClass="glow-text-orange"
-          subtext="From smart factories to autonomous systems, our robotics solutions redefine what machines can achieve."
+      <section style={{ position: 'relative', overflow: 'hidden', paddingTop: '9.5rem', paddingBottom: '2rem' }}>
+        <AmbientVideoHeroBackdrop
+          mp4Src="/videos/domains/robotics-ambient.mp4"
+          webmSrc="/videos/domains/robotics-ambient.webm"
+          posterSrc="/images/domains/robotics-factory.jpg"
+          alt="Autonomous robotics and smart factory floor"
+          accentColor="orange"
+          opacity={0.4}
         />
+        <div className="container" style={{ position: 'relative', zIndex: 1 }}>
+          <PageHeader 
+            pillText={<><Settings size={14} /> ROBOTICS & AUTOMATION</>}
+            pillColor="#FF5E00"
+            titleLine1="INTELLIGENT"
+            titleLine2="AUTOMATION"
+            titleColorClass="glow-text-orange"
+            subtext="From smart factories to autonomous systems, our robotics solutions redefine what machines can achieve."
+          />
+        </div>
+      </section>
+
+      <div className="container" style={{ paddingTop: '2rem', paddingBottom: '6rem' }}>
 
         <motion.div 
           variants={staggerContainer}
@@ -704,25 +766,30 @@ const Robotics = () => {
           initial="hidden"
           whileInView="show"
           viewport={{ once: true, margin: "-100px" }}
-          style={{ display: 'flex', flexDirection: 'column', gap: '2rem', maxWidth: '900px', margin: '0 auto' }}
+          style={{ display: 'flex', flexDirection: 'column', gap: '2rem', maxWidth: '960px', margin: '0 auto' }}
         >
           {cards.map((c, i) => (
-            <motion.div key={i} variants={fadeUpVariant} className="dark-card" style={{ display: 'flex', gap: '2rem', alignItems: 'flex-start' }}>
-              <div style={{ 
-                minWidth: '60px', height: '60px', 
-                display: 'flex', alignItems: 'center', justifyContent: 'center', 
-                border: `1px solid rgba(255,255,255,0.05)`, 
-                borderRadius: '8px',
-                backgroundColor: 'rgba(0,0,0,0.3)'
-              }}>
-                {c.icon}
-              </div>
-              <div>
-                <h3 style={{ fontSize: '1.2rem', marginBottom: '0.8rem', fontWeight: 700, letterSpacing: '1px', textTransform: 'uppercase' }}><HighlightText text={c.title} /></h3>
-                <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem', lineHeight: 1.6, marginBottom: '1.5rem' }}><HighlightText text={c.desc} /></p>
-                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
-                  {c.tags.map(tag => <span key={tag} className="tag-pill">{tag}</span>)}
+            <motion.div key={i} variants={fadeUpVariant} className="dark-card" style={{ display: 'flex', flexWrap: 'wrap', gap: '2rem', alignItems: 'center' }}>
+              <div style={{ flex: '1 1 420px', display: 'flex', gap: '1.5rem', alignItems: 'flex-start' }}>
+                <div style={{ 
+                  minWidth: '60px', height: '60px', 
+                  display: 'flex', alignItems: 'center', justifyContent: 'center', 
+                  border: `1px solid rgba(255,255,255,0.05)`, 
+                  borderRadius: '8px',
+                  backgroundColor: 'rgba(0,0,0,0.3)'
+                }}>
+                  {c.icon}
                 </div>
+                <div>
+                  <h3 style={{ fontSize: '1.2rem', marginBottom: '0.8rem', fontWeight: 700, letterSpacing: '1px', textTransform: 'uppercase' }}><HighlightText text={c.title} /></h3>
+                  <p style={{ color: 'var(--text-secondary)', fontSize: '0.95rem', lineHeight: 1.6, marginBottom: '1.5rem' }}><HighlightText text={c.desc} /></p>
+                  <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0.5rem' }}>
+                    {c.tags.map(tag => <span key={tag} className="tag-pill">{tag}</span>)}
+                  </div>
+                </div>
+              </div>
+              <div style={{ flex: '0 1 280px', minWidth: '240px', width: '100%' }}>
+                <VisualFrame src={c.img} alt={c.title} height="190px" accentColor="#FF5E00" borderRadius="12px" />
               </div>
             </motion.div>
           ))}
@@ -757,26 +824,44 @@ const Company = () => {
 
   return (
     <Layout>
-      <div className="container" style={{ paddingTop: '8rem', paddingBottom: '6rem' }}>
-        <PageHeader 
-          pillText={<><Globe size={14} /> ABOUT VAIOMS</>}
-          pillColor="#A0A0A0"
-          titleLine1="GLOBAL SCALE."
-          titleLine2="INFINITE AMBITION."
-          titleColorClass="glow-text-cyan"
-          subtext="VAIOMS Global operates at the intersection of AI, telecommunications, and robotics — engineering solutions that define the next era of technology."
+      <section style={{ position: 'relative', overflow: 'hidden', paddingTop: '9.5rem', paddingBottom: '2rem' }}>
+        <AmbientVideoHeroBackdrop
+          mp4Src="/videos/domains/telecom-ambient.mp4"
+          webmSrc="/videos/domains/telecom-ambient.webm"
+          posterSrc="/images/vaioms_parallax_company.png"
+          alt="VAIOMS global technology network operations"
+          accentColor="cyan"
+          opacity={0.34}
         />
+        <div className="container" style={{ position: 'relative', zIndex: 1 }}>
+          <PageHeader 
+            pillText={<><Globe size={14} /> ABOUT VAIOMS</>}
+            pillColor="#A0A0A0"
+            titleLine1="GLOBAL SCALE."
+            titleLine2="INFINITE AMBITION."
+            titleColorClass="glow-text-cyan"
+            subtext="VAIOMS Global operates at the intersection of AI, telecommunications, and robotics — engineering solutions that define the next era of technology."
+          />
+        </div>
+      </section>
 
+      <div className="container" style={{ paddingTop: '2rem', paddingBottom: '6rem' }}>
         {/* Global Presence Map Section */}
-        <div style={{ margin: '6rem 0', textAlign: 'center' }}>
+        <div style={{ margin: '4rem 0 6rem', textAlign: 'center' }}>
           <motion.div variants={fadeUpVariant} initial="hidden" whileInView="show" viewport={{ once: true }}>
             <h4 style={{ color: '#00FF9D', fontSize: '0.8rem', letterSpacing: '2px', textTransform: 'uppercase', marginBottom: '1rem' }}>WORLDWIDE OPERATIONS</h4>
             <h2 className="heading-md" style={{ marginBottom: '3rem' }}>GLOBAL TECHNOLOGY ECOSYSTEM</h2>
           </motion.div>
           
-          <div style={{ position: 'relative', width: '100%', maxWidth: '1000px', margin: '0 auto', height: '500px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', overflow: 'hidden', border: '1px solid rgba(255,255,255,0.05)' }}>
-            {/* Abstract Map Background */}
-            <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, opacity: 0.2, backgroundImage: 'url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 1000 500\'%3E%3Cpath fill=\'%23ffffff\' d=\'M100,100 Q150,50 200,100 T300,100 T400,150 T500,100 T600,150 T700,100 T800,150 T900,100\'/%3E%3C/svg%3E")', backgroundSize: 'cover' }} />
+          <div style={{ position: 'relative', width: '100%', maxWidth: '1000px', margin: '0 auto', height: '500px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', overflow: 'hidden', border: '1px solid rgba(0,212,255,0.18)', boxShadow: '0 24px 60px rgba(0,0,0,0.5)' }}>
+            {/* Global Network Background */}
+            <img
+              src="/images/domains/global-telecom.jpg"
+              alt="Global technology ecosystem hubs"
+              loading="lazy"
+              style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: 0.45 }}
+            />
+            <div aria-hidden="true" style={{ position: 'absolute', inset: 0, background: 'radial-gradient(circle at center, rgba(10,12,18,0.2) 0%, rgba(10,10,12,0.82) 100%)' }} />
             
             {/* Map Dots */}
             {mapLocations.map((loc, i) => (
@@ -842,7 +927,7 @@ const Services = () => {
       title: 'DIGITAL TRANSFORMATION & ENABLEMENT',
       desc: 'Partner with our strategic engineering teams to architect your transition from legacy monolithic systems to intelligent, AI-driven digital ecosystems.',
       highlights: ['Enterprise Modernization', 'AI Transformation', 'Infrastructure Evolution', 'Intelligent Automation'],
-      img: '/images/vaioms_parallax_home.png',
+      img: '/images/domains/digital-infra.jpg',
       glow: 'glow-ai',
       iconColor: '#00D4FF'
     },
@@ -850,7 +935,7 @@ const Services = () => {
       title: 'END-TO-END DELIVERY',
       desc: 'Seamless execution and global deployment of advanced technology infrastructure. From initial provisioning to final cutover, we manage the entire lifecycle.',
       highlights: ['Global Deployment Services', 'Telecom Infrastructure Rollout', 'AI System Implementation', 'Network Transformation'],
-      img: '/images/vaioms_parallax_telecom.png',
+      img: '/images/domains/global-telecom.jpg',
       glow: 'glow-telecom',
       iconColor: '#00FF9D'
     },
@@ -858,7 +943,7 @@ const Services = () => {
       title: 'ADVANCED INTEGRATIONS',
       desc: 'Ensure seamless operability across hybrid environments. We architect complex APIs connecting your core infrastructure with next-generation edge systems.',
       highlights: ['API Integrations', 'Enterprise Connectivity', 'AI Workflow Orchestration', 'Hybrid Cloud Networking'],
-      img: '/images/vaioms_parallax_company.png',
+      img: '/images/oss_bss_diagram.jpg',
       glow: 'glow-quantum',
       iconColor: '#8A2BE2'
     },
@@ -866,7 +951,7 @@ const Services = () => {
       title: 'DEVOPS EXCELLENCE',
       desc: 'Accelerate your delivery pipelines with intelligent automation. We build resilient, cloud-native CI/CD systems that ensure high availability and rapid scaling.',
       highlights: ['CI/CD Systems', 'Cloud-Native Deployment', 'Infrastructure Automation', 'High-Availability Architectures'],
-      img: '/images/vaioms_parallax_ai.png',
+      img: '/images/domains/ai-neural.jpg',
       glow: 'glow-ai',
       iconColor: '#00D4FF'
     },
@@ -874,7 +959,7 @@ const Services = () => {
       title: 'MANAGED SERVICES',
       desc: 'Offload operational complexity to our global Network Operations Centers (NOC). We provide 24/7 intelligent monitoring and proactive incident resolution.',
       highlights: ['Enterprise Support', 'Infrastructure Monitoring', 'AIOps Management', 'Telecom Operations Support'],
-      img: '/images/vaioms_parallax_home.png',
+      img: '/images/vaioms_parallax_company.png',
       glow: 'glow-telecom',
       iconColor: '#00FF9D'
     },
@@ -882,7 +967,7 @@ const Services = () => {
       title: 'SUPPORT SERVICES',
       desc: 'Dedicated technical assistance engineered for enterprise scale. Our tier-3 engineers are available globally to maintain your critical infrastructure.',
       highlights: ['Tier-3 Technical Support', 'Infrastructure Maintenance', 'AI Platform Support', 'Global Assistance'],
-      img: '/images/vaioms_parallax_telecom.png',
+      img: '/images/telecom_network_hub.jpg',
       glow: 'glow-quantum',
       iconColor: '#8A2BE2'
     },
@@ -890,7 +975,7 @@ const Services = () => {
       title: 'SECURITY & REGULATORY ASSURANCE',
       desc: 'Fortify your digital perimeter with our zero-trust compliance frameworks. We ensure your global infrastructure meets strict international regulatory standards.',
       highlights: ['Cybersecurity Compliance', 'Telecom Security', 'Infrastructure Protection', 'AI Governance Frameworks'],
-      img: '/images/vaioms_parallax_company.png',
+      img: '/images/domains/cybersecurity-shield.jpg',
       glow: 'glow-security',
       iconColor: '#FF5E00'
     }
@@ -899,9 +984,17 @@ const Services = () => {
   return (
     <Layout>
       {/* 1. HERO SECTION */}
-      <section ref={heroRef} style={{ position: 'relative', minHeight: '85vh', display: 'flex', alignItems: 'center', paddingTop: '6rem' }}>
-        <div className="particles-bg" style={{ backgroundImage: 'radial-gradient(circle at 50% 50%, rgba(0, 212, 255, 0.05) 0%, transparent 60%)' }} />
-        <motion.div style={{ y: yParallax, opacity: opacityParallax, width: '100%' }}>
+      <section ref={heroRef} style={{ position: 'relative', minHeight: '85vh', display: 'flex', alignItems: 'center', paddingTop: '9rem', overflow: 'hidden' }}>
+        <AmbientVideoHeroBackdrop
+          mp4Src="/videos/domains/infra-ambient.mp4"
+          webmSrc="/videos/domains/infra-ambient.webm"
+          posterSrc="/images/vaioms_parallax_company.png"
+          alt="Enterprise technology services and global network operations center"
+          accentColor="cyan"
+          opacity={0.38}
+        />
+        <div className="particles-bg" style={{ backgroundImage: 'radial-gradient(circle at 50% 50%, rgba(0, 212, 255, 0.05) 0%, transparent 60%)', zIndex: 1 }} />
+        <motion.div style={{ y: yParallax, opacity: opacityParallax, width: '100%', position: 'relative', zIndex: 1 }}>
           <div className="container" style={{ textAlign: 'center', maxWidth: '900px' }}>
             <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1 }}>
               <div className="page-top-pill" style={{ color: '#00D4FF', border: '1px solid #00D4FF', marginBottom: '2rem' }}>
@@ -1005,7 +1098,7 @@ const Services = () => {
             style={{ display: 'flex', flexWrap: 'wrap', gap: '4rem', background: 'rgba(15,15,15,0.6)', borderRadius: '24px', overflow: 'hidden', border: '1px solid rgba(255,255,255,0.05)' }}
           >
             {/* Left Visual Side */}
-            <div style={{ flex: '1 1 400px', position: 'relative', minHeight: '300px', backgroundImage: 'url(/images/vaioms_parallax_home.png)', backgroundSize: 'cover', backgroundPosition: 'center' }}>
+            <div style={{ flex: '1 1 400px', position: 'relative', minHeight: '300px', backgroundImage: 'url(/images/domains/smart-city-realestate.jpg)', backgroundSize: 'cover', backgroundPosition: 'center' }}>
               <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, background: 'linear-gradient(to right, rgba(10,10,10,0.8), rgba(10,10,10,0.2))' }} />
               <div style={{ position: 'absolute', bottom: '3rem', left: '3rem', right: '3rem' }}>
                 <h2 className="heading-md" style={{ marginBottom: '1rem' }}>ENTERPRISE CONSULTING</h2>
@@ -1087,17 +1180,25 @@ const Solutions = () => {
   ];
 
   const industries = [
-    { title: 'TELECOMMUNICATIONS', img: '/images/vaioms_parallax_telecom.png', impact: 'Modernizing core networks for 5G slicing and edge deployment.' },
-    { title: 'SMART INFRASTRUCTURE', img: '/images/vaioms_parallax_home.png', impact: 'Building resilient, <HighlightText text="AI" />-powered smart city ecosystems.' },
-    { title: 'FINANCIAL SERVICES', img: '/images/vaioms_parallax_company.png', impact: 'Securing global transactions with zero-trust cyber grids.' },
+    { title: 'TELECOMMUNICATIONS', img: '/images/telecom_network_hub.jpg', impact: 'Modernizing core networks for 5G slicing and edge deployment.' },
+    { title: 'SMART INFRASTRUCTURE', img: '/images/domains/smart-city-realestate.jpg', impact: 'Building resilient, AI-powered smart city ecosystems.' },
+    { title: 'FINANCIAL SERVICES', img: '/images/domains/cybersecurity-shield.jpg', impact: 'Securing global transactions with zero-trust cyber grids.' },
   ];
 
   return (
     <Layout>
       {/* 1. HERO SECTION */}
-      <section ref={heroRef} style={{ position: 'relative', minHeight: '85vh', display: 'flex', alignItems: 'center', paddingTop: '6rem' }}>
-        <div className="particles-bg" style={{ backgroundImage: 'radial-gradient(circle at 15% 50%, rgba(0, 255, 157, 0.08) 0%, transparent 50%), radial-gradient(circle at 85% 30%, rgba(0, 212, 255, 0.05) 0%, transparent 50%)' }} />
-        <motion.div style={{ y: yParallax, opacity: opacityParallax, width: '100%' }}>
+      <section ref={heroRef} style={{ position: 'relative', minHeight: '85vh', display: 'flex', alignItems: 'center', paddingTop: '9rem', overflow: 'hidden' }}>
+        <AmbientVideoHeroBackdrop
+          mp4Src="/videos/domains/telecom-ambient.mp4"
+          webmSrc="/videos/domains/telecom-ambient.webm"
+          posterSrc="/images/domains/global-telecom.jpg"
+          alt="Enterprise transformation and connected industry solutions"
+          accentColor="emerald"
+          opacity={0.4}
+        />
+        <div className="particles-bg" style={{ backgroundImage: 'radial-gradient(circle at 15% 50%, rgba(0, 255, 157, 0.08) 0%, transparent 50%), radial-gradient(circle at 85% 30%, rgba(0, 212, 255, 0.05) 0%, transparent 50%)', zIndex: 1 }} />
+        <motion.div style={{ y: yParallax, opacity: opacityParallax, width: '100%', position: 'relative', zIndex: 1 }}>
           <div className="container" style={{ textAlign: 'center', maxWidth: '900px' }}>
             <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1 }}>
               <div className="page-top-pill" style={{ color: '#00FF9D', border: '1px solid #00FF9D', marginBottom: '2rem' }}>
@@ -1221,7 +1322,7 @@ const Solutions = () => {
             style={{ display: 'flex', flexWrap: 'wrap', gap: '4rem', background: 'rgba(15,15,15,0.6)', borderRadius: '24px', overflow: 'hidden', border: '1px solid rgba(255,255,255,0.05)' }}
           >
             {/* Left Visual Side */}
-            <div style={{ flex: '1 1 400px', position: 'relative', minHeight: '300px', backgroundImage: 'url(/images/vaioms_parallax_ai.png)', backgroundSize: 'cover', backgroundPosition: 'center' }}>
+            <div style={{ flex: '1 1 400px', position: 'relative', minHeight: '300px', backgroundImage: 'url(/images/domains/ai-neural.jpg)', backgroundSize: 'cover', backgroundPosition: 'center' }}>
               <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, background: 'linear-gradient(to right, rgba(10,10,10,0.8), rgba(10,10,10,0.2))' }} />
               <div style={{ position: 'absolute', bottom: '3rem', left: '3rem', right: '3rem' }}>
                 <h2 className="heading-md" style={{ marginBottom: '1rem' }}>STRATEGIC PARTNERSHIP</h2>
@@ -1293,12 +1394,27 @@ const Products = () => {
   const yParallax = useTransform(scrollYProgress, [0, 1], ["0%", "40%"]);
   const opacityParallax = useTransform(scrollYProgress, [0, 1], [1, 0]);
 
+  const categoryVisuals: Record<string, string> = {
+    AI: '/images/domains/ai-neural.jpg',
+    Telecom: '/images/telecom_network_hub.jpg',
+    Quantum: '/images/domains/quantum-core.jpg',
+    Security: '/images/domains/cybersecurity-shield.jpg',
+  };
+
   return (
     <Layout>
       {/* 1. HERO SECTION */}
-      <section ref={heroRef} style={{ position: 'relative', minHeight: '85vh', display: 'flex', alignItems: 'center', paddingTop: '6rem' }}>
-        <div className="particles-bg" />
-        <motion.div style={{ y: yParallax, opacity: opacityParallax, width: '100%' }}>
+      <section ref={heroRef} style={{ position: 'relative', minHeight: '85vh', display: 'flex', alignItems: 'center', paddingTop: '9rem', overflow: 'hidden' }}>
+        <AmbientVideoHeroBackdrop
+          mp4Src="/videos/domains/infra-ambient.mp4"
+          webmSrc="/videos/domains/infra-ambient.webm"
+          posterSrc="/images/domains/digital-infra.jpg"
+          alt="VAIMOS enterprise technology products and infrastructure"
+          accentColor="cyan"
+          opacity={0.42}
+        />
+        <div className="particles-bg" style={{ zIndex: 1 }} />
+        <motion.div style={{ y: yParallax, opacity: opacityParallax, width: '100%', position: 'relative', zIndex: 1 }}>
           <div className="container" style={{ textAlign: 'center', maxWidth: '900px' }}>
             <motion.div initial={{ opacity: 0, y: 30 }} animate={{ opacity: 1, y: 0 }} transition={{ duration: 1 }}>
               <div className="page-top-pill" style={{ color: '#00D4FF', border: '1px solid #00D4FF', marginBottom: '2rem' }}>
@@ -1326,6 +1442,20 @@ const Products = () => {
       {/* 2. PRODUCT GRID */}
       <section id="product-grid" className="section-padding" style={{ minHeight: '80vh' }}>
         <div className="container">
+          <div style={{ maxWidth: '1020px', margin: '0 auto 4rem' }}>
+            <InteractiveVisualGallery
+              accentColor="#00D4FF"
+              height="360px"
+              items={[
+                { src: '/images/domains/digital-infra.jpg', alt: 'Hyperscale digital infrastructure core' },
+                { src: '/images/domains/ai-neural.jpg', alt: 'Enterprise AI intelligence platform' },
+                { src: '/images/telecom_network_hub.jpg', alt: '5G and 6G telecom orchestration hub' },
+                { src: '/images/domains/quantum-core.jpg', alt: 'Quantum infrastructure platform' },
+                { src: '/images/domains/cybersecurity-shield.jpg', alt: 'Cyber defense zero-trust architecture' },
+              ]}
+            />
+          </div>
+
           <motion.div layout style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fill, minmax(320px, 1fr))', gap: '2rem' }}>
             <AnimatePresence>
               {productsData.map(product => (
@@ -1338,6 +1468,15 @@ const Products = () => {
                   transition={{ duration: 0.4, type: 'spring', bounce: 0.2 }}
                 >
                   <div className={`product-card ${product.glow}`}>
+                    <div style={{ margin: '-2.5rem -2rem 1.5rem -2rem', height: '130px', overflow: 'hidden', position: 'relative', borderBottom: '1px solid rgba(255,255,255,0.06)' }}>
+                      <img
+                        src={categoryVisuals[product.category] || '/images/domains/digital-infra.jpg'}
+                        alt=""
+                        loading="lazy"
+                        style={{ width: '100%', height: '100%', objectFit: 'cover', opacity: 0.72 }}
+                      />
+                      <div aria-hidden="true" style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(15,15,15,0.1) 0%, rgba(15,15,15,0.88) 100%)' }} />
+                    </div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '1.5rem' }}>
                       <span style={{ fontSize: '0.75rem', fontWeight: 600, textTransform: 'uppercase', color: 'var(--text-secondary)', letterSpacing: '1px' }}>
                         {product.type}
@@ -1375,9 +1514,9 @@ const Products = () => {
 
           <div style={{ display: 'flex', gap: '2rem', overflowX: 'auto', paddingBottom: '2rem', scrollbarWidth: 'none' }}>
             {[
-              { img: '/images/vaioms_parallax_telecom.png', title: 'Global Telecom Orchestration', industry: 'TELECOMMUNICATIONS', desc: 'Deploying the 5G Orchestration Platform across 12 countries to unify network slicing.' },
-              { img: '/images/vaioms_parallax_ai.png', title: 'Autonomous Manufacturing', industry: 'SMART INFRASTRUCTURE', desc: 'Integrating <HighlightText text="AI" /> Agents to predict supply chain disruptions with 99.8% accuracy.' },
-              { img: '/images/vaioms_parallax_company.png', title: 'Zero-Trust Financial Grid', industry: 'BANKING & FINANCE', desc: 'Implementing Cyber Defense Grid to secure cross-border transactions globally.' }
+              { img: '/images/telecom_network_hub.jpg', title: 'Global Telecom Orchestration', industry: 'TELECOMMUNICATIONS', desc: 'Deploying the 5G Orchestration Platform across 12 countries to unify network slicing.' },
+              { img: '/images/domains/robotics-factory.jpg', title: 'Autonomous Manufacturing', industry: 'SMART INFRASTRUCTURE', desc: 'Integrating AI Agents to predict supply chain disruptions with 99.8% accuracy.' },
+              { img: '/images/domains/cybersecurity-shield.jpg', title: 'Zero-Trust Financial Grid', industry: 'BANKING & FINANCE', desc: 'Implementing Cyber Defense Grid to secure cross-border transactions globally.' }
             ].map((caseStudy, i) => (
               <motion.div 
                 key={i} 
@@ -1404,7 +1543,7 @@ const Products = () => {
             style={{ display: 'flex', flexWrap: 'wrap', gap: '4rem', background: 'rgba(15,15,15,0.6)', borderRadius: '24px', overflow: 'hidden', border: '1px solid rgba(255,255,255,0.05)' }}
           >
             {/* Left Visual Side */}
-            <div style={{ flex: '1 1 400px', position: 'relative', minHeight: '300px', backgroundImage: 'url(/images/vaioms_parallax_home.png)', backgroundSize: 'cover', backgroundPosition: 'center' }}>
+            <div style={{ flex: '1 1 400px', position: 'relative', minHeight: '300px', backgroundImage: 'url(/images/domains/digital-infra.jpg)', backgroundSize: 'cover', backgroundPosition: 'center' }}>
               <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, background: 'linear-gradient(to right, rgba(10,10,10,0.8), rgba(10,10,10,0.2))' }} />
               <div style={{ position: 'absolute', bottom: '3rem', left: '3rem', right: '3rem' }}>
                 <h2 className="heading-md" style={{ marginBottom: '1rem' }}>ENTERPRISE DEPLOYMENT</h2>
@@ -1469,7 +1608,31 @@ const Products = () => {
 const Contact = () => {
   return (
     <Layout>
-      <div className="container" style={{ paddingTop: '8rem', paddingBottom: '6rem' }}>
+      <div style={{ position: 'relative', overflow: 'hidden' }}>
+        <div
+          aria-hidden="true"
+          style={{
+            position: 'absolute',
+            inset: 0,
+            backgroundImage: 'url(/images/vaioms_parallax_company.png)',
+            backgroundSize: 'cover',
+            backgroundPosition: 'center',
+            opacity: 0.18,
+            pointerEvents: 'none',
+            zIndex: 0,
+          }}
+        />
+        <div
+          aria-hidden="true"
+          style={{
+            position: 'absolute',
+            inset: 0,
+            background: 'radial-gradient(circle at 50% 20%, rgba(10,12,18,0.6) 0%, rgba(10,10,10,0.96) 75%)',
+            pointerEvents: 'none',
+            zIndex: 0,
+          }}
+        />
+        <div className="container" style={{ paddingTop: '9.5rem', paddingBottom: '6rem', position: 'relative', zIndex: 1 }}>
         <PageHeader 
           titleLine1="LET'S BUILD"
           titleLine2="TOGETHER"
@@ -1553,6 +1716,7 @@ const Contact = () => {
           </motion.div>
 
         </motion.div>
+      </div>
       </div>
     </Layout>
   );

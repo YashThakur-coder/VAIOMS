@@ -6,6 +6,8 @@ import {
   Video, LineChart, Key, Bell, X, CheckCircle
 } from 'lucide-react';
 import HighlightText from '../components/HighlightText';
+import AmbientVideoHeroBackdrop from '../components/Media/AmbientVideoHeroBackdrop';
+import InteractiveVisualGallery from '../components/Media/InteractiveVisualGallery';
 
 const fadeUpVariant = {
   hidden: { opacity: 0, y: 30 },
@@ -44,10 +46,15 @@ const RealEstate = () => {
   return (
     <Layout>
       {/* Hero Section */}
-      <div style={{ position: 'relative', minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingTop: '80px', overflow: 'hidden' }}>
-        {/* Background Image & Overlays */}
-        <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, backgroundImage: 'url(/images/vaioms_parallax_ai.png)', backgroundSize: 'cover', backgroundPosition: 'center', filter: 'brightness(0.4) contrast(1.2)', zIndex: -2 }} />
-        <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, background: 'linear-gradient(to bottom, rgba(10,10,15,0.7), rgba(10,10,15,1))', zIndex: -1 }} />
+      <div style={{ position: 'relative', minHeight: '100vh', display: 'flex', alignItems: 'center', justifyContent: 'center', paddingTop: '124px', overflow: 'hidden' }}>
+        <AmbientVideoHeroBackdrop
+          mp4Src="/videos/domains/realestate-ambient.mp4"
+          webmSrc="/videos/domains/realestate-ambient.webm"
+          posterSrc="/images/domains/smart-city-realestate.jpg"
+          alt="Smart cities and futuristic real estate architecture"
+          accentColor="cyan"
+          opacity={0.55}
+        />
         
         <div className="container" style={{ textAlign: 'center', zIndex: 1, paddingBottom: '4rem' }}>
           <motion.div variants={staggerContainer} initial="hidden" animate="show" style={{ maxWidth: '900px', margin: '0 auto' }}>
@@ -56,7 +63,7 @@ const RealEstate = () => {
               Platform in Development
             </motion.div>
             
-            <motion.h1 variants={fadeUpVariant} className="heading-xl" style={{ fontSize: '4.5rem', marginBottom: '1.5rem', lineHeight: 1.1 }}>
+            <motion.h1 variants={fadeUpVariant} className="heading-xl" style={{ fontSize: 'clamp(2.1rem, 5.5vw, 4.5rem)', marginBottom: '1.5rem', lineHeight: 1.1 }}>
               <span style={{ fontSize: '3rem', verticalAlign: 'middle', marginRight: '10px' }}>🏡</span> Real Estate is<br/>Coming Soon
             </motion.h1>
             
@@ -78,7 +85,7 @@ const RealEstate = () => {
       </div>
 
       {/* Development Status Section */}
-      <div className="container" style={{ padding: '4rem 0' }}>
+      <div className="container" style={{ padding: '4rem 1.5rem', overflowX: 'hidden' }}>
         <motion.div 
           variants={fadeUpVariant} initial="hidden" whileInView="show" viewport={{ once: true }}
           style={{ background: 'rgba(15, 15, 20, 0.6)', border: '1px solid rgba(255, 255, 255, 0.05)', borderRadius: '24px', padding: '3rem', maxWidth: '800px', margin: '-100px auto 4rem', position: 'relative', zIndex: 10, backdropFilter: 'blur(12px)', textAlign: 'center' }}
@@ -113,7 +120,19 @@ const RealEstate = () => {
       </div>
 
       {/* What's Coming Section */}
-      <div className="container" style={{ paddingBottom: '8rem' }}>
+      <div className="container" style={{ paddingBottom: '8rem', overflowX: 'hidden' }}>
+        <div style={{ maxWidth: '960px', margin: '0 auto 5rem' }}>
+          <InteractiveVisualGallery
+            accentColor="#00D4FF"
+            height="360px"
+            items={[
+              { src: '/images/domains/smart-city-realestate.jpg', alt: 'Smart city and architectural real estate digital twin' },
+              { src: '/images/iot_smart_grid.jpg', alt: 'Connected smart city infrastructure grid' },
+              { src: '/images/domains/digital-infra.jpg', alt: 'Smart building cloud infrastructure core' },
+            ]}
+          />
+        </div>
+
         <motion.div variants={fadeUpVariant} initial="hidden" whileInView="show" viewport={{ once: true }} style={{ textAlign: 'center', marginBottom: '4rem' }}>
           <h2 className="heading-lg">WHAT'S COMING</h2>
           <div style={{ width: '60px', height: '4px', background: 'linear-gradient(90deg, transparent, #00D4FF, #0066FF, transparent)', margin: '1.5rem auto 0' }} />

@@ -1,7 +1,7 @@
-import React, { useRef } from 'react';
+import React, { useRef, useState, useEffect } from 'react';
 import Layout from '../components/Layout';
-import { motion, useScroll, useTransform } from 'framer-motion';
-import { Cpu, Radio, Settings, ChevronRight } from 'lucide-react';
+import { motion, useScroll, useTransform, useReducedMotion } from 'framer-motion';
+import { Cpu, Radio, Settings, ChevronRight, ChevronDown, ArrowRight } from 'lucide-react';
 import HighlightText from '../components/HighlightText';
 import { Link } from 'react-router-dom';
 
@@ -19,67 +19,188 @@ const fadeUpVariant = {
 };
 
 const Home: React.FC = () => {
+  const heroRef = useRef<HTMLElement | null>(null);
   const showcaseRef = useRef(null);
+  const prefersReducedMotion = useReducedMotion();
+  const [videoReady, setVideoReady] = useState(false);
+  const [isMobileViewport, setIsMobileViewport] = useState(() =>
+    typeof window !== 'undefined' ? window.innerWidth < 768 : false
+  );
+  const [shouldLoadVideo, setShouldLoadVideo] = useState(false);
+
+  useEffect(() => {
+    const handleResize = () => {
+      setIsMobileViewport(window.innerWidth < 768);
+    };
+    window.addEventListener('resize', handleResize, { passive: true });
+    return () => window.removeEventListener('resize', handleResize);
+  }, []);
+
+  // Lazy-activate hero video once hero section is in view and motion is allowed
+  useEffect(() => {
+    if (prefersReducedMotion) {
+      return;
+    }
+
+    const el = heroRef.current;
+    if (!el || typeof IntersectionObserver === 'undefined') {
+      const id = window.requestAnimationFrame(() => setShouldLoadVideo(true));
+      return () => window.cancelAnimationFrame(id);
+    }
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) {
+          setShouldLoadVideo(true);
+          observer.disconnect();
+        }
+      },
+      { threshold: 0.05 }
+    );
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [prefersReducedMotion]);
+
+  const { scrollYProgress: heroScrollProgress } = useScroll({
+    target: heroRef,
+    offset: ['start start', 'end start'],
+  });
+  const heroMediaY = useTransform(heroScrollProgress, [0, 1], ['0%', '18%']);
+  const heroContentOpacity = useTransform(heroScrollProgress, [0, 0.75], [1, 0.2]);
+
   const { scrollYProgress } = useScroll({
     target: showcaseRef,
     offset: ["start end", "end start"]
   });
   const yParallax = useTransform(scrollYProgress, [0, 1], ["-20%", "20%"]);
 
+  const scrollToIndustries = () => {
+    const el = document.getElementById('industries');
+    if (el) {
+      el.scrollIntoView({ behavior: prefersReducedMotion ? 'auto' : 'smooth' });
+    }
+  };
+
   return (
     <Layout>
-      {/* Hero Section */}
-      <section style={{ position: 'relative', height: '100vh', display: 'flex', alignItems: 'center', overflow: 'hidden' }}>
-        <video 
-          autoPlay 
-          muted 
-          loop 
-          playsInline
-          style={{
-            position: 'absolute',
-            top: '50%', 
-            left: '50%', 
-            transform: 'translate(-50%, -50%)',
-            minWidth: '100%',
-            minHeight: '100%',
-            width: 'auto',
-            height: 'auto',
-            zIndex: -2,
-            objectFit: 'cover'
-          }}
-          poster="/images/vaioms_hero_bg.png"
+      {/* SpaceX-Inspired Cinematic Hero Section */}
+      <section ref={heroRef} className="vaimos-hero">
+        {/* Background Media Layer with Subtle Parallax */}
+        <motion.div
+          className="vaimos-hero-media"
+          style={prefersReducedMotion ? undefined : { y: heroMediaY }}
         >
-          <source src="https://assets.mixkit.co/videos/preview/mixkit-abstract-technology-network-connections-background-loop-27357-large.mp4" type="video/mp4" />
-        </video>
-        <div style={{
-          position: 'absolute',
-          top: 0, left: 0, right: 0, bottom: 0,
-          background: 'linear-gradient(to bottom, rgba(10,10,10,0.6) 0%, rgba(10,10,10,0.8) 100%)',
-          zIndex: -1,
-        }} />
-        
-        <div className="container" style={{ zIndex: 1 }}>
+          {/* Visually consistent high-res fallback poster while video loads or when reduced motion is preferred */}
+          <img
+            src="/images/vaioms_hero_poster.jpg"
+            alt="VAIMOS global digital infrastructure and connected orbital network"
+            className="vaimos-hero-poster"
+          />
+
+          {!prefersReducedMotion && shouldLoadVideo && (
+            <video
+              key={isMobileViewport ? 'mobile-video' : 'desktop-video'}
+              autoPlay
+              muted
+              loop
+              playsInline
+              preload={isMobileViewport ? 'metadata' : 'auto'}
+              poster="/images/vaioms_hero_poster.jpg"
+              onCanPlay={() => setVideoReady(true)}
+              onLoadedData={() => setVideoReady(true)}
+              className={`vaimos-hero-video ${videoReady ? 'is-ready' : ''}`}
+              aria-hidden="true"
+            >
+              {isMobileViewport ? (
+                <source src="/videos/vaimos-hero-mobile.mp4" type="video/mp4" />
+              ) : (
+                <>
+                  <source src="/videos/vaimos-hero.webm" type="video/webm" />
+                  <source src="/videos/vaimos-hero.mp4" type="video/mp4" />
+                </>
+              )}
+            </video>
+          )}
+        </motion.div>
+
+        {/* Cinematic Dark Overlays & Subtle Cyan Ambient Glow */}
+        <div className="vaimos-hero-scrim" aria-hidden="true" />
+        <div className="vaimos-hero-vignette" aria-hidden="true" />
+        <div className="vaimos-hero-glow" aria-hidden="true" />
+
+        <motion.div
+          className="container vaimos-hero-container"
+          style={prefersReducedMotion ? undefined : { opacity: heroContentOpacity }}
+        >
           <motion.div
-            initial={{ opacity: 0, y: 50 }}
+            initial={prefersReducedMotion ? false : { opacity: 0, y: 32 }}
             animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 1.2 }}
-            style={{ maxWidth: '800px' }}
+            transition={{ duration: prefersReducedMotion ? 0 : 0.9, ease: [0.22, 1, 0.36, 1] }}
+            className="vaimos-hero-content"
           >
-            <h1 className="heading-xl" style={{ marginBottom: '1.5rem', textShadow: '0 4px 20px rgba(0,0,0,0.5)' }}>
-              ENGINEERING THE <span className="glow-text-cyan">FUTURE</span> OF <HighlightText text="AI" />, TELECOM & ROBOTICS
-            </h1>
-            <p style={{ fontSize: '1.25rem', color: 'var(--text-secondary)', marginBottom: '3rem', maxWidth: '600px', lineHeight: 1.6 }}>
+            <motion.div
+              initial={prefersReducedMotion ? false : { opacity: 0, y: 14 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: prefersReducedMotion ? 0 : 0.7, delay: 0.1 }}
+              className="vaimos-hero-kicker"
+            >
+              <span className="vaimos-hero-kicker-dot" aria-hidden="true" />
+              QUANTUM · AI · TELECOM · SECURITY · REAL ESTATE
+            </motion.div>
+
+            <motion.h1
+              initial={prefersReducedMotion ? false : { opacity: 0, y: 22 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: prefersReducedMotion ? 0 : 0.85, delay: 0.2, ease: [0.22, 1, 0.36, 1] }}
+              className="heading-xl vaimos-hero-title"
+            >
+              ENGINEERING THE <span className="glow-text-cyan">FUTURE</span> OF{' '}
+              <HighlightText text="AI" />, TELECOM &amp; ROBOTICS
+            </motion.h1>
+
+            <motion.p
+              initial={prefersReducedMotion ? false : { opacity: 0, y: 18 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: prefersReducedMotion ? 0 : 0.8, delay: 0.35 }}
+              className="vaimos-hero-subtitle"
+            >
               Building intelligent, scalable infrastructure for next-generation industries.
-            </p>
-            <Link to="/ai" className="btn-cyan-solid">
-              Explore Solutions
-            </Link>
+            </motion.p>
+
+            <motion.div
+              initial={prefersReducedMotion ? false : { opacity: 0, y: 18 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: prefersReducedMotion ? 0 : 0.8, delay: 0.48 }}
+              className="vaimos-hero-actions"
+            >
+              <Link to="/solutions" className="btn-cyan-solid vaimos-hero-btn">
+                Explore Our Solutions
+                <ArrowRight size={16} aria-hidden="true" />
+              </Link>
+              <Link to="/products" className="btn-secondary vaimos-hero-btn-secondary">
+                Discover Our Technologies
+              </Link>
+            </motion.div>
           </motion.div>
-        </div>
+        </motion.div>
+
+        {/* Scroll Down Cue */}
+        <motion.button
+          type="button"
+          onClick={scrollToIndustries}
+          initial={prefersReducedMotion ? false : { opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: prefersReducedMotion ? 0 : 1, delay: 0.75 }}
+          className="vaimos-hero-scroll-cue"
+          aria-label="Scroll to Core Industries"
+        >
+          <span>Scroll</span>
+          <ChevronDown size={18} className="vaimos-hero-scroll-icon" aria-hidden="true" />
+        </motion.button>
       </section>
 
       {/* Industries Section */}
-      <section className="section-padding" style={{ position: 'relative' }}>
+      <section id="industries" className="section-padding" style={{ position: 'relative', scrollMarginTop: '124px' }}>
         <div className="glow-green" style={{ top: '20%', right: '10%' }} />
         <div className="container">
           <motion.div 
@@ -97,36 +218,48 @@ const Home: React.FC = () => {
           >
             <motion.div variants={fadeUpVariant}>
               <Link to="/ai">
-                <motion.div whileHover={{ scale: 1.03 }} transition={{ type: "spring", stiffness: 400, damping: 25 }} className="glass-panel" style={{ height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', cursor: 'pointer' }}>
-                  <div style={{ padding: '1.5rem', borderRadius: '50%', backgroundColor: 'rgba(0, 212, 255, 0.1)', marginBottom: '1.5rem' }}>
-                    <Cpu size={40} color="#00D4FF" />
+                <motion.div whileHover={{ scale: 1.03 }} transition={{ type: "spring", stiffness: 400, damping: 25 }} className="glass-panel vaimos-industry-card" style={{ height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', cursor: 'pointer', position: 'relative', overflow: 'hidden' }}>
+                  <img src="/images/domains/ai-neural.jpg" alt="" loading="lazy" className="vaimos-industry-card-bg" aria-hidden="true" />
+                  <div className="vaimos-industry-card-scrim" aria-hidden="true" />
+                  <div style={{ position: 'relative', zIndex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+                    <div style={{ padding: '1.5rem', borderRadius: '50%', backgroundColor: 'rgba(0, 212, 255, 0.14)', border: '1px solid rgba(0, 212, 255, 0.25)', marginBottom: '1.5rem' }}>
+                      <Cpu size={40} color="#00D4FF" />
+                    </div>
+                    <h3 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}><HighlightText text="AI" /></h3>
+                    <p style={{ color: 'var(--text-secondary)' }}>Intelligent systems & automation</p>
                   </div>
-                  <h3 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}><HighlightText text="AI" /></h3>
-                  <p style={{ color: 'var(--text-secondary)' }}>Intelligent systems & automation</p>
                 </motion.div>
               </Link>
             </motion.div>
 
             <motion.div variants={fadeUpVariant}>
               <Link to="/telecom">
-                <motion.div whileHover={{ scale: 1.03 }} transition={{ type: "spring", stiffness: 400, damping: 25 }} className="glass-panel" style={{ height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', cursor: 'pointer' }}>
-                  <div style={{ padding: '1.5rem', borderRadius: '50%', backgroundColor: 'rgba(0, 255, 157, 0.1)', marginBottom: '1.5rem' }}>
-                    <Radio size={40} color="#00FF9D" />
+                <motion.div whileHover={{ scale: 1.03 }} transition={{ type: "spring", stiffness: 400, damping: 25 }} className="glass-panel vaimos-industry-card" style={{ height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', cursor: 'pointer', position: 'relative', overflow: 'hidden' }}>
+                  <img src="/images/domains/global-telecom.jpg" alt="" loading="lazy" className="vaimos-industry-card-bg" aria-hidden="true" />
+                  <div className="vaimos-industry-card-scrim" aria-hidden="true" />
+                  <div style={{ position: 'relative', zIndex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+                    <div style={{ padding: '1.5rem', borderRadius: '50%', backgroundColor: 'rgba(0, 255, 157, 0.14)', border: '1px solid rgba(0, 255, 157, 0.25)', marginBottom: '1.5rem' }}>
+                      <Radio size={40} color="#00FF9D" />
+                    </div>
+                    <h3 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>Telecom</h3>
+                    <p style={{ color: 'var(--text-secondary)' }}>Next-gen connectivity solutions</p>
                   </div>
-                  <h3 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>Telecom</h3>
-                  <p style={{ color: 'var(--text-secondary)' }}>Next-gen connectivity solutions</p>
                 </motion.div>
               </Link>
             </motion.div>
 
             <motion.div variants={fadeUpVariant}>
               <Link to="/robotics">
-                <motion.div whileHover={{ scale: 1.03 }} transition={{ type: "spring", stiffness: 400, damping: 25 }} className="glass-panel" style={{ height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', cursor: 'pointer' }}>
-                  <div style={{ padding: '1.5rem', borderRadius: '50%', backgroundColor: 'rgba(255, 94, 0, 0.1)', marginBottom: '1.5rem' }}>
-                    <Settings size={40} color="#FF5E00" />
+                <motion.div whileHover={{ scale: 1.03 }} transition={{ type: "spring", stiffness: 400, damping: 25 }} className="glass-panel vaimos-industry-card" style={{ height: '100%', display: 'flex', flexDirection: 'column', alignItems: 'center', textAlign: 'center', cursor: 'pointer', position: 'relative', overflow: 'hidden' }}>
+                  <img src="/images/domains/robotics-factory.jpg" alt="" loading="lazy" className="vaimos-industry-card-bg" aria-hidden="true" />
+                  <div className="vaimos-industry-card-scrim" aria-hidden="true" />
+                  <div style={{ position: 'relative', zIndex: 1, display: 'flex', flexDirection: 'column', alignItems: 'center' }}>
+                    <div style={{ padding: '1.5rem', borderRadius: '50%', backgroundColor: 'rgba(255, 94, 0, 0.14)', border: '1px solid rgba(255, 94, 0, 0.25)', marginBottom: '1.5rem' }}>
+                      <Settings size={40} color="#FF5E00" />
+                    </div>
+                    <h3 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>Robotics</h3>
+                    <p style={{ color: 'var(--text-secondary)' }}>Autonomous systems & Industrial <HighlightText text="AI" /></p>
                   </div>
-                  <h3 style={{ fontSize: '1.5rem', marginBottom: '1rem' }}>Robotics</h3>
-                  <p style={{ color: 'var(--text-secondary)' }}>Autonomous systems & Industrial <HighlightText text="AI" /></p>
                 </motion.div>
               </Link>
             </motion.div>
@@ -205,9 +338,15 @@ const Home: React.FC = () => {
 
           <motion.div 
             variants={fadeUpVariant} initial="hidden" whileInView="show" viewport={{ once: true }}
-            style={{ position: 'relative', width: '100%', maxWidth: '800px', margin: '0 auto', height: '300px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', overflow: 'hidden', border: '1px solid rgba(255,255,255,0.05)', marginBottom: '3rem' }}
+            style={{ position: 'relative', width: '100%', maxWidth: '800px', margin: '0 auto', height: '300px', background: 'rgba(255,255,255,0.02)', borderRadius: '16px', overflow: 'hidden', border: '1px solid rgba(0,212,255,0.18)', boxShadow: '0 20px 50px rgba(0,0,0,0.5)', marginBottom: '3rem' }}
           >
-            <div style={{ position: 'absolute', top: 0, left: 0, right: 0, bottom: 0, opacity: 0.2, backgroundImage: 'url("data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' viewBox=\'0 0 1000 500\'%3E%3Cpath fill=\'%23ffffff\' d=\'M100,100 Q150,50 200,100 T300,100 T400,150 T500,100 T600,150 T700,100 T800,150 T900,100\'/%3E%3C/svg%3E")', backgroundSize: 'cover' }} />
+            <img
+              src="/images/domains/global-telecom.jpg"
+              alt="Global connected enterprise ecosystem"
+              loading="lazy"
+              style={{ position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover', opacity: 0.45 }}
+            />
+            <div aria-hidden="true" style={{ position: 'absolute', inset: 0, background: 'radial-gradient(circle at center, rgba(10,12,18,0.15) 0%, rgba(10,10,12,0.8) 100%)' }} />
             
             {[
               { top: '30%', left: '20%' }, { top: '35%', left: '28%' }, { top: '25%', left: '48%' }, 

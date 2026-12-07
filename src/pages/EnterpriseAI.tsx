@@ -3,6 +3,7 @@ import Layout from '../components/Layout';
 import { motion, useScroll, useTransform } from 'framer-motion';
 import { Brain, ArrowRight, Sparkles } from 'lucide-react';
 import HighlightText from '../components/HighlightText';
+import AmbientVideoHeroBackdrop from '../components/Media/AmbientVideoHeroBackdrop';
 
 // Import all 14 modular sections
 import AIInfrastructureGrid from '../components/EnterpriseAI/AIInfrastructureGrid';
@@ -60,10 +61,16 @@ const EnterpriseAI: React.FC = () => {
       <div style={{ backgroundColor: '#050505', color: '#FFFFFF', minHeight: '100vh', overflowX: 'hidden' }}>
         
         {/* SECTION 1: HERO SECTION */}
-        <section className="container" style={{ paddingTop: '8rem', paddingBottom: '6rem', position: 'relative' }}>
-          
-          {/* Subtle Cyber Glowing Background */}
-          <div style={{ position: 'absolute', top: '15%', left: '50%', transform: 'translate(-50%, -50%)', width: '600px', height: '600px', background: 'radial-gradient(circle, rgba(0, 212, 255, 0.12) 0%, rgba(0, 255, 157, 0.05) 50%, transparent 70%)', filter: 'blur(60px)', zIndex: 0, pointerEvents: 'none' }} />
+        <section style={{ position: 'relative', overflow: 'hidden', paddingTop: '9.5rem', paddingBottom: '2rem' }}>
+          <AmbientVideoHeroBackdrop
+            mp4Src="/videos/domains/ai-ambient.mp4"
+            webmSrc="/videos/domains/ai-ambient.webm"
+            posterSrc="/images/domains/ai-neural.jpg"
+            alt="Enterprise AI neural network lattice"
+            accentColor="cyan"
+            opacity={0.38}
+          />
+          <div className="container" style={{ position: 'relative', zIndex: 1, paddingBottom: '4rem' }}>
 
           <motion.div 
             variants={fadeUpVariant}
@@ -120,6 +127,7 @@ const EnterpriseAI: React.FC = () => {
           </motion.div>
 
           <ParallaxDivider imageSrc="/images/vaioms_parallax_ai.png" />
+          </div>
         </section>
 
         {/* SECTION 2: AI INFRASTRUCTURE */}

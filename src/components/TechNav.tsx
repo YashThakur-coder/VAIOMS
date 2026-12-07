@@ -1,124 +1,261 @@
-import React, { useState, useEffect } from 'react';
-import { Link } from 'react-router-dom';
+import React, { useState, useEffect, useRef } from 'react';
+import { Link, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
+import { ChevronDown, ArrowRight } from 'lucide-react';
+import { TECH_CATEGORIES } from '../data/navigation';
 
 const TechNav: React.FC = () => {
-  const [activeMenu, setActiveMenu] = useState<string | null>(null);
+  const [activeMenuState, setActiveMenuState] = useState<{ name: string; path: string } | null>(null);
   const [isScrolled, setIsScrolled] = useState(false);
+  const closeTimerRef = useRef<number | null>(null);
+  const lastPointerTypeRef = useRef<string>('mouse');
+  const navRef = useRef<HTMLDivElement | null>(null);
+  const location = useLocation();
+
+  const activeMenu =
+    activeMenuState?.path === location.pathname ? activeMenuState.name : null;
+
+  const setActiveMenu = (name: string | null) => {
+    setActiveMenuState(name ? { name, path: location.pathname } : null);
+  };
+
+  const clearCloseTimer = () => {
+    if (closeTimerRef.current !== null) {
+      window.clearTimeout(closeTimerRef.current);
+      closeTimerRef.current = null;
+    }
+  };
+
+  const openMenu = (name: string) => {
+    clearCloseTimer();
+    setActiveMenuState({ name, path: location.pathname });
+  };
+
+  const scheduleClose = () => {
+    clearCloseTimer();
+    closeTimerRef.current = window.setTimeout(() => {
+      setActiveMenuState(null);
+      closeTimerRef.current = null;
+    }, 110);
+  };
 
   useEffect(() => {
     const handleScroll = () => {
-      setIsScrolled(window.scrollY > 50);
+      setIsScrolled(window.scrollY > 30);
     };
-    window.addEventListener('scroll', handleScroll);
-    return () => window.removeEventListener('scroll', handleScroll);
+    handleScroll();
+    window.addEventListener('scroll', handleScroll, { passive: true });
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      clearCloseTimer();
+    };
   }, []);
 
-  const techLinks = [
-    { name: 'Quantum', path: '/quantum' },
-    { name: 'AI', path: '/ai' },
-    { name: 'Telecom', path: '/telecom' },
-    { name: 'Security', path: '/security' },
-    { name: 'Real Estate', path: '/real-estate' }
-  ];
+  // Close dropdown on Escape or outside click/tap
+  useEffect(() => {
+    if (!activeMenu) return;
 
-  const megaMenus: Record<string, { label: string, path: string }[]> = {
-    'Quantum': [
-      { label: 'Quantum Infrastructure', path: '/quantum' },
-      { label: 'Quantum Security', path: '/quantum' },
-      { label: 'Quantum Networking', path: '/quantum' },
-      { label: 'Quantum Research', path: '/quantum' }
-    ],
-    'AI': [
-      { label: 'AI Agents', path: '/ai' },
-      { label: 'Enterprise AI', path: '/ai' },
-      { label: 'Automation Systems', path: '/ai' },
-      { label: 'AI APIs', path: '/ai' },
-      { label: 'Predictive Intelligence', path: '/ai' }
-    ],
-    'Telecom': [
-      { label: '4G', path: '/telecom' },
-      { label: '5G', path: '/telecom' },
-      { label: '6G', path: '/telecom' },
-      { label: 'NTN', path: '/telecom' },
-      { label: 'Private Networks', path: '/telecom' }
-    ],
-    'Security': [
-      { label: 'Cybersecurity', path: '/security' },
-      { label: 'AI Security', path: '/security' },
-      { label: 'Network Security', path: '/security' },
-      { label: 'Cloud Security', path: '/security' }
-    ]
+    const handlePointerDownOutside = (e: PointerEvent) => {
+      if (navRef.current && !navRef.current.contains(e.target as Node)) {
+        clearCloseTimer();
+        setActiveMenuState(null);
+      }
+    };
+
+    const handleEscape = (e: KeyboardEvent) => {
+      if (e.key === 'Escape') {
+        clearCloseTimer();
+        setActiveMenuState(null);
+      }
+    };
+
+    document.addEventListener('pointerdown', handlePointerDownOutside);
+    window.addEventListener('keydown', handleEscape);
+    return () => {
+      document.removeEventListener('pointerdown', handlePointerDownOutside);
+      window.removeEventListener('keydown', handleEscape);
+    };
+  }, [activeMenu]);
+
+  const handleTriggerPointerDown = (e: React.PointerEvent) => {
+    lastPointerTypeRef.current = e.pointerType || 'mouse';
+  };
+
+  const handleTriggerClick = (e: React.MouseEvent, categoryName: string) => {
+    // On touch/pen devices, first tap opens the dropdown instead of immediately navigating
+    const isTouchDevice =
+      lastPointerTypeRef.current === 'touch' ||
+      (typeof window !== 'undefined' && window.matchMedia('(hover: none)').matches);
+
+    if (isTouchDevice && activeMenu !== categoryName) {
+      e.preventDefault();
+      openMenu(categoryName);
+      return;
+    }
+
+    clearCloseTimer();
+    setActiveMenu(null);
+  };
+
+  const handleItemKeyDown = (e: React.KeyboardEvent<HTMLLIElement>, categoryName: string) => {
+    const menuItems = Array.from(
+      e.currentTarget.querySelectorAll<HTMLAnchorElement>('[role="menuitem"]')
+    );
+    const trigger = e.currentTarget.querySelector<HTMLAnchorElement>('.tech-nav-link');
+
+    if (e.key === 'ArrowDown') {
+      e.preventDefault();
+      if (activeMenu !== categoryName) {
+        openMenu(categoryName);
+        window.requestAnimationFrame(() => {
+          const first = e.currentTarget.querySelector<HTMLAnchorElement>('[role="menuitem"]');
+          first?.focus();
+        });
+        return;
+      }
+      const currentIdx = menuItems.indexOf(document.activeElement as HTMLAnchorElement);
+      const nextIdx = currentIdx < 0 ? 0 : (currentIdx + 1) % menuItems.length;
+      menuItems[nextIdx]?.focus();
+    } else if (e.key === 'ArrowUp' && activeMenu === categoryName && menuItems.length > 0) {
+      e.preventDefault();
+      const currentIdx = menuItems.indexOf(document.activeElement as HTMLAnchorElement);
+      if (currentIdx <= 0) {
+        trigger?.focus();
+      } else {
+        menuItems[currentIdx - 1]?.focus();
+      }
+    } else if (e.key === 'Escape' && activeMenu === categoryName) {
+      e.preventDefault();
+      clearCloseTimer();
+      setActiveMenu(null);
+      trigger?.focus();
+    }
+  };
+
+  const handleItemBlur = (e: React.FocusEvent<HTMLLIElement>) => {
+    const nextFocused = e.relatedTarget as Node | null;
+    if (!nextFocused || !e.currentTarget.contains(nextFocused)) {
+      scheduleClose();
+    }
   };
 
   return (
-    <div 
-      style={{
-        position: 'fixed',
-        top: '80px', // Below the main navbar which is roughly 80px tall
-        left: 0,
-        right: 0,
-        zIndex: 90,
-        backgroundColor: isScrolled ? 'rgba(10, 10, 10, 0.95)' : 'transparent',
-        backdropFilter: isScrolled ? 'blur(12px)' : 'none',
-        borderBottom: '1px solid rgba(255,255,255,0.05)',
-        transition: 'all 0.3s ease'
-      }}
-      onMouseLeave={() => setActiveMenu(null)}
+    <div
+      ref={navRef}
+      className={`tech-nav-bar ${isScrolled || activeMenu ? 'is-solid' : ''}`}
+      onMouseLeave={scheduleClose}
     >
-      <div className="container" style={{ display: 'flex', justifyContent: 'center', gap: '3rem' }}>
-        {techLinks.map((link) => (
-          <div 
-            key={link.name}
-            onMouseEnter={() => setActiveMenu(megaMenus[link.name] ? link.name : null)}
-          >
-            <Link to={link.path} className="tech-nav-link">
-              {link.name}
-            </Link>
-          </div>
-        ))}
-      </div>
-
+      {/* SpaceX-inspired subtle top-down gradient scrim while a dropdown is active */}
       <AnimatePresence>
         {activeMenu && (
           <motion.div
-            initial={{ opacity: 0, y: -10 }}
-            animate={{ opacity: 1, y: 0 }}
-            exit={{ opacity: 0, y: -10 }}
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
             transition={{ duration: 0.2 }}
-            className="mega-menu-container"
-          >
-            <div className="mega-menu-content">
-              <div style={{ flex: 1 }}>
-                <h3 style={{ color: '#00D4FF', marginBottom: '1.5rem', fontSize: '0.85rem', letterSpacing: '2px' }}>
-                  {activeMenu.toUpperCase()} SOLUTIONS
-                </h3>
-                <div style={{ display: 'grid', gridTemplateColumns: 'repeat(2, 1fr)', gap: '1rem' }}>
-                  {megaMenus[activeMenu].map((item) => (
-                    <Link 
-                      key={item.label} 
-                      to={item.path} 
-                      className="mega-menu-item"
-                      onClick={() => setActiveMenu(null)}
-                    >
-                      {item.label}
-                    </Link>
-                  ))}
-                </div>
-              </div>
-              <div style={{ flex: '0 0 300px', display: 'flex', alignItems: 'center', justifyContent: 'center', background: 'rgba(255,255,255,0.02)', borderRadius: '8px', padding: '2rem', textAlign: 'center' }}>
-                <div>
-                  <div style={{ width: '40px', height: '40px', borderRadius: '50%', background: 'rgba(0, 212, 255, 0.1)', margin: '0 auto 1rem', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
-                    <div style={{ width: '8px', height: '8px', borderRadius: '50%', background: '#00D4FF' }} />
-                  </div>
-                  <h4 style={{ fontSize: '1rem', marginBottom: '0.5rem' }}>Explore {activeMenu}</h4>
-                  <p style={{ fontSize: '0.8rem', color: 'var(--text-secondary)' }}>Discover our enterprise-grade {activeMenu.toLowerCase()} capabilities.</p>
-                </div>
-              </div>
-            </div>
-          </motion.div>
+            className="tech-nav-backdrop"
+            aria-hidden="true"
+          />
         )}
       </AnimatePresence>
+
+      <div className="tech-nav-inner">
+        <ul className="tech-nav-list">
+          {TECH_CATEGORIES.map((category, index) => {
+            const isOpen = activeMenu === category.name;
+            const isRouteActive = location.pathname === category.path;
+            const slug = category.name.toLowerCase().replace(/\s+/g, '-');
+            const isLast = index === TECH_CATEGORIES.length - 1;
+
+            return (
+              <li
+                key={category.name}
+                className="tech-nav-item"
+                onMouseEnter={() => openMenu(category.name)}
+                onMouseLeave={scheduleClose}
+                onFocus={() => openMenu(category.name)}
+                onBlur={handleItemBlur}
+                onKeyDown={(e) => handleItemKeyDown(e, category.name)}
+              >
+                <Link
+                  to={category.path}
+                  className={`tech-nav-link ${isOpen ? 'is-open' : ''} ${isRouteActive ? 'is-active' : ''}`}
+                  aria-haspopup="menu"
+                  aria-expanded={isOpen}
+                  aria-controls={`tech-dropdown-${slug}`}
+                  onPointerDown={handleTriggerPointerDown}
+                  onClick={(e) => handleTriggerClick(e, category.name)}
+                >
+                  <span>{category.name}</span>
+                  <ChevronDown
+                    size={13}
+                    className={`tech-nav-chevron ${isOpen ? 'is-rotated' : ''}`}
+                    aria-hidden="true"
+                  />
+                </Link>
+
+                {/* SpaceX-style vertical dropdown anchored directly beneath parent category */}
+                <AnimatePresence>
+                  {isOpen && (
+                    <motion.div
+                      id={`tech-dropdown-${slug}`}
+                      role="menu"
+                      aria-label={`${category.name} submenu`}
+                      initial={{ opacity: 0, y: -8 }}
+                      animate={{ opacity: 1, y: 0 }}
+                      exit={{ opacity: 0, y: -6 }}
+                      transition={{ duration: 0.18, ease: [0.22, 1, 0.36, 1] }}
+                      className={`tech-dropdown-bridge ${isLast ? 'is-right-edge' : ''}`}
+                      onMouseEnter={() => openMenu(category.name)}
+                      onMouseLeave={scheduleClose}
+                    >
+                      <div className="tech-dropdown-panel">
+                        <div className="tech-dropdown-header">
+                          <span className="tech-dropdown-tagline">{category.tagline}</span>
+                          <Link
+                            to={category.path}
+                            className="tech-dropdown-overview"
+                            role="menuitem"
+                            onClick={() => {
+                              clearCloseTimer();
+                              setActiveMenu(null);
+                            }}
+                          >
+                            Overview
+                            <ArrowRight size={11} aria-hidden="true" />
+                          </Link>
+                        </div>
+
+                        <div className="tech-dropdown-items">
+                          {category.items.map((item) => (
+                            <Link
+                              key={item.label}
+                              to={item.path}
+                              role="menuitem"
+                              className="tech-dropdown-item"
+                              onClick={() => {
+                                clearCloseTimer();
+                                setActiveMenu(null);
+                              }}
+                            >
+                              <span>{item.label}</span>
+                              <ArrowRight
+                                size={12}
+                                className="tech-dropdown-item-arrow"
+                                aria-hidden="true"
+                              />
+                            </Link>
+                          ))}
+                        </div>
+                      </div>
+                    </motion.div>
+                  )}
+                </AnimatePresence>
+              </li>
+            );
+          })}
+        </ul>
+      </div>
     </div>
   );
 };

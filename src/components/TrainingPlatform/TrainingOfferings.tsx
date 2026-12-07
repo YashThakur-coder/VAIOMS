@@ -29,6 +29,7 @@ const TrainingOfferings: React.FC<OfferingsProps> = ({
       icon: <Network size={32} color="#00FF9D" />,
       color: "#00FF9D",
       glow: "rgba(0, 255, 157, 0.15)",
+      img: "/images/telecom_network_hub.jpg",
       courseCount: "133 Courses",
       technologies: ["4G", "LTE / VoLTE", "5G NR", "6G", "O-RAN", "Cloud RAN", "OSS/BSS", "AI & Network Automation", "Private Networks", "Transport & Fiber", "Signaling & Protocols"]
     },
@@ -39,6 +40,7 @@ const TrainingOfferings: React.FC<OfferingsProps> = ({
       icon: <Cpu size={32} color="#00D4FF" />,
       color: "#00D4FF",
       glow: "rgba(0, 212, 255, 0.15)",
+      img: "/images/domains/ai-neural.jpg",
       courseCount: "12+ Courses",
       technologies: ["Machine Learning", "Deep Learning", "Generative AI", "LLMs", "Prompt Engineering", "Computer Vision", "NLP", "AI Agents", "RAG", "Fine Tuning", "Vector Databases"]
     },
@@ -49,6 +51,7 @@ const TrainingOfferings: React.FC<OfferingsProps> = ({
       icon: <Radio size={32} color="#8A2BE2" />,
       color: "#8A2BE2",
       glow: "rgba(138, 43, 226, 0.15)",
+      img: "/images/domains/quantum-core.jpg",
       courseCount: "8+ Courses",
       technologies: ["Quantum Computing", "Quantum Networking", "Quantum Cryptography", "Quantum Algorithms", "Quantum Communication"]
     },
@@ -59,6 +62,7 @@ const TrainingOfferings: React.FC<OfferingsProps> = ({
       icon: <Building2 size={32} color="#FF007A" />,
       color: "#FF007A",
       glow: "rgba(255, 0, 122, 0.15)",
+      img: "/images/domains/smart-city-realestate.jpg",
       courseCount: "6+ Courses",
       technologies: ["Smart Buildings", "Digital Twins", "IoT Buildings", "Smart Cities", "PropTech", "BIM"]
     }
@@ -113,6 +117,15 @@ const TrainingOfferings: React.FC<OfferingsProps> = ({
                   <div style={{ position: 'absolute', top: 0, right: 0, width: '150px', height: '150px', background: `radial-gradient(circle, ${pillar.glow} 0%, transparent 70%)`, filter: 'blur(30px)', zIndex: 0 }} />
 
                   <div style={{ position: 'relative', zIndex: 1 }}>
+                    <div style={{ margin: '-2.5rem -2rem 1.5rem -2rem', height: '130px', overflow: 'hidden', position: 'relative', borderBottom: '1px solid rgba(255,255,255,0.08)' }}>
+                      <img
+                        src={pillar.img}
+                        alt=""
+                        loading="lazy"
+                        style={{ width: '100%', height: '100%', objectFit: 'cover', opacity: 0.72 }}
+                      />
+                      <div aria-hidden="true" style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(10,12,18,0.12) 0%, rgba(10,12,18,0.88) 100%)' }} />
+                    </div>
                     <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: '1.5rem' }}>
                       <div style={{ width: '64px', height: '64px', borderRadius: '16px', background: 'rgba(255,255,255,0.04)', border: '1px solid rgba(255,255,255,0.1)', display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
                         {pillar.icon}
